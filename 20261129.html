@@ -1,0 +1,591 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Financial Times Orgrimmar · CAMWOW EU4 Realm 5 PvE Horde · 2026-11-29</title>
+<meta property="og:title" content="Boots formula spike melts away as flask recipes heat up">
+<meta property="og:description" content="Financial Times Orgrimmar · CAMWOW EU4 Realm 5 PvE Horde · 2026-11-29">
+<meta property="og:type" content="article">
+<meta name="theme-color" content="#8b1a1a">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:url" content="https://squanchy13.github.io/ft-og/20261129.html">
+<meta property="og:image" content="https://squanchy13.github.io/ft-og/assets/discord_banner.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="en" href="https://squanchy13.github.io/ft-og/20261129.html">
+<link rel="alternate" hreflang="de" href="https://squanchy13.github.io/ft-og/20261129.de.html">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=EB+Garamond:ital,wght@0,400;0,600;1,400&display=swap');
+
+/* Horde war-scroll theme (see the styling brief): a three-part scroll image,
+   Cinzel headings in blood red, EB Garamond body in dark brown ink. */
+:root{
+  --ink:#2b1a10;           /* body text: dark brown, never pure black */
+  --ink-soft:#5b4130;      /* captions */
+  --blood:#8b1a1a;         /* headings, key numbers, emphasis */
+  --iron:#3a3532;          /* borders, rules, table lines */
+  --bronze:#8a5a2b;        /* secondary accents, links */
+  --moss:#4a5a22;          /* muted green: buy signals, falling prices */
+  --parchment-tint:rgba(120,70,30,0.08);
+  --q-uncommon:#3d5e1a; --q-rare:#24477a; --q-epic:#5b2d7a;   /* item quality, muted */
+  --c-gold:#b08a2e; --c-silver:#8d8d88; --c-copper:#9a5530;
+  --f-head:'Cinzel', 'Trajan Pro', Georgia, serif;
+  --f-body:'EB Garamond', Garamond, Georgia, serif;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{background:#1a1210}
+body{margin:0; padding:40px 16px; background:#1a1210; font-family:var(--f-body); color:var(--ink); font-size:18px; line-height:1.6}
+
+/* ---- the scroll ---- */
+.scroll{max-width:1440px; margin:0 auto}
+.scroll-top,.scroll-bottom{width:100%; background-size:100% auto; background-repeat:no-repeat}
+.scroll-bottom{position:relative}
+.scroll-body{position:relative; isolation:isolate; display:flow-root}   /* flow-root keeps the lifted masthead from pulling the body up */
+.scroll-body::before{content:""; position:absolute; inset:0; z-index:-1; background-size:100% auto; background-repeat:repeat-y}   /* the parchment, kept separate so its fade never clips the text */
+.scroll-body > * + *{margin-top:2.2em}
+.scroll-top{background-image:url('assets/scrolls/v2/top.webp'); aspect-ratio:2544 / 900}
+.scroll-bottom{background-image:url('assets/scrolls/v2/bottom.webp'); aspect-ratio:2544 / 912; margin-top:-4.717%}
+.scroll-body{padding:0 19% 64px}
+.scroll-body::before{background-image:url('assets/scrolls/v2/middle.webp'); --fade:calc(min(1440px, 100vw - 32px) * 0.0472); -webkit-mask-image:linear-gradient(90deg, transparent 14%, #000 14%, #000 86%, transparent 86%), linear-gradient(#000 calc(100% - var(--fade)), transparent); -webkit-mask-composite:source-over; mask-image:linear-gradient(90deg, transparent 14%, #000 14%, #000 86%, transparent 86%), linear-gradient(#000 calc(100% - var(--fade)), transparent); mask-composite:add}
+header{margin-top:-17.74%}
+@media (max-width:600px){ .scroll-body{padding:0 19.5% 40px} header{margin-top:-18.03%} }
+
+/* ---- type ---- */
+h1,h2,h3{font-family:var(--f-head); color:var(--blood); letter-spacing:.04em; margin:1.4em 0 .5em; text-wrap:balance}
+h1{font-size:2.2em; text-align:center; font-weight:800; margin:0; line-height:1}
+h2{font-size:1.5em; font-weight:800; border-bottom:2px solid var(--iron); padding-bottom:.2em; margin:0 0 .4em}
+h3{font-size:1.15em; font-weight:600; color:var(--iron)}
+a{color:var(--bronze)}
+strong{color:var(--blood)}
+hr{border:none; height:2px; background:linear-gradient(to right,transparent,var(--iron),transparent); margin:2em 0}
+.lede{margin:0; color:var(--ink-soft); max-width:62ch; font-style:italic}
+.callout{border-left:4px solid var(--blood); background:var(--parchment-tint); padding:12px 16px; margin:1.2em 0 0; font-style:italic}
+.callout.quiet{border-left-color:var(--bronze)}
+.callout.eventwarn{font-style:normal; margin:0 0 1em}
+
+/* ---- masthead ---- */
+header{text-align:center; position:relative}
+.logo{display:block; width:min(440px,92%); height:auto; margin:0 auto}
+h1 .wordmark{display:block}
+.subtitle{margin:.6em 0 0; font-style:italic; font-size:1.1em}
+.eyebrow{margin-top:.5em; font-family:var(--f-head); font-weight:600; font-size:13px; letter-spacing:.12em; text-transform:uppercase; color:var(--iron)}
+.meta{font-style:italic; color:var(--ink-soft); font-size:16px}
+.seal{position:absolute; right:-4%; top:-10px; width:80px; height:80px; border-radius:50%;
+  background:radial-gradient(circle at 38% 34%, #a8352a, var(--blood) 55%, #4a0d0d);
+  box-shadow:0 3px 6px rgba(0,0,0,.35), inset 0 -3px 6px rgba(0,0,0,.35);
+  display:grid; place-items:center; transform:rotate(-12deg);
+  font-family:var(--f-head); font-weight:800; color:#efd2a6; font-size:11px; letter-spacing:.08em; line-height:1.15; text-align:center}
+.seal::before{content:""; position:absolute; inset:7px; border-radius:50%; border:1.5px dashed rgba(239,210,166,.55)}
+
+/* ---- figures at the top ---- */
+.pulse{display:grid; grid-template-columns:repeat(4,1fr); border-top:2px solid var(--iron); border-bottom:2px solid var(--iron); margin-top:1.4em}
+.pulse div{padding:12px 8px; text-align:center}
+.pulse div + div{border-left:1px solid rgba(58,53,50,.3)}
+.pulse b{display:block; font-family:var(--f-head); font-weight:800; font-size:1.4em; color:var(--blood); font-variant-numeric:tabular-nums}
+.pulse span{font-family:var(--f-head); font-weight:600; font-size:11px; letter-spacing:.08em; text-transform:uppercase; color:var(--iron)}
+
+/* ---- the analyst's word ---- */
+.headline{font-family:var(--f-head); font-weight:800; color:var(--blood); font-size:1.35em; line-height:1.25; margin:0; text-wrap:balance}
+.lead .callout{font-size:1.02em}
+.lead .callout p{margin:0} .lead .callout p + p{margin-top:.7em}
+.byline{display:block; margin-top:.5em; font-size:15px; font-style:italic; color:var(--ink-soft)}
+
+/* ---- tables ---- */
+.tbl{overflow-x:auto; margin:1.2em 0 0}
+table{width:100%; border-collapse:collapse; font-variant-numeric:tabular-nums; min-width:520px}
+th{font-family:var(--f-head); font-weight:600; font-size:13px; letter-spacing:.04em; color:var(--blood); text-align:right; border-bottom:2px solid var(--iron); padding:8px}
+th:first-child,td:first-child{text-align:left}
+td{padding:8px; text-align:right; border-bottom:1px solid rgba(58,53,50,.3); vertical-align:baseline}
+tr:nth-child(even) td{background:var(--parchment-tint)}
+.item{font-weight:600; text-decoration:none; color:var(--ink)}
+.item:hover,.item:focus-visible{text-decoration:underline}
+.item:focus-visible{outline:2px solid var(--blood); outline-offset:2px}
+.q2{color:var(--q-uncommon)} .q3{color:var(--q-rare)} .q4{color:var(--q-epic)}
+.cat{display:block; font-size:14px; font-style:italic; color:var(--ink-soft); font-weight:400}
+.cat.thin{color:var(--blood)}
+.sig{font-family:var(--f-head); font-weight:600; font-size:13px; padding:1px 7px; white-space:nowrap}
+.sig.buy{color:var(--moss); border:1px solid var(--moss)}
+.sig.sell{color:var(--blood); border:1px solid var(--blood)}
+.note{font-size:15px; font-style:italic; color:var(--ink-soft); text-align:left; max-width:30ch}
+.ico{width:20px; height:20px; vertical-align:-4px; margin-right:7px; border:1px solid var(--iron)}
+.empty{margin:1em 0 0}
+
+/* ---- coins ---- */
+.m{white-space:nowrap}
+.m i{display:inline-block; width:.6em; height:.6em; border-radius:50%; margin:0 .22em 0 .1em; vertical-align:.02em; box-shadow:inset 0 -1px 1px rgba(0,0,0,.35)}
+.m .g{background:var(--c-gold)} .m .s{background:var(--c-silver)} .m .c{background:var(--c-copper)}
+
+/* ---- charts ---- */
+.charts{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:26px 34px; margin-top:1.2em}
+figure{margin:0; min-width:0; position:relative}
+figcaption{display:flex; justify-content:space-between; align-items:baseline; gap:10px; flex-wrap:wrap}
+figcaption .chg{font-family:var(--f-head); font-size:13px; font-weight:600}
+.up{color:var(--blood)} .down{color:var(--moss)}
+svg.chart{width:100%; height:auto; display:block; margin-top:4px; overflow:visible; touch-action:pan-y}
+svg.chart text{font-family:var(--f-body); font-size:11px; fill:var(--ink-soft)}
+.tip{position:absolute; pointer-events:none; background:rgba(43,26,16,.92); color:#efdfbf; font-size:14px; padding:4px 8px; white-space:nowrap; transform:translate(-50%,-110%)}
+.legend{display:flex; gap:18px; font-size:15px; color:var(--ink-soft); font-style:italic; margin-top:.6em; flex-wrap:wrap}
+.legend svg{vertical-align:middle; margin-right:6px}
+
+/* ---- lists ---- */
+.ideas{list-style:none; padding:0; margin:1em 0 0; display:grid; gap:10px}
+.ideas li{padding-left:20px; position:relative}
+.ideas li::before{content:"◆"; color:var(--blood); position:absolute; left:0; top:.15em; font-size:.75em}
+h3.sub{margin:1.6em 0 0}
+.news{list-style:none; padding:0; margin:1em 0 0}
+.news li{display:grid; grid-template-columns:5.6em minmax(0,1fr); gap:4px 14px; padding:12px 0; border-bottom:1px solid rgba(58,53,50,.3)}
+.imp{font-family:var(--f-head); font-weight:600; font-size:12px; text-align:center; padding:2px 0; align-self:start; letter-spacing:.04em}
+.imp.high{background:var(--blood); color:#efd2a6}
+.imp.medium{border:1px solid var(--blood); color:var(--blood)}
+.imp.low,.imp.unrated{border:1px solid var(--iron); color:var(--iron)}
+.news a.t{font-weight:600; text-decoration:none; color:var(--ink)}
+.news a.t:hover,.news a.t:focus-visible{text-decoration:underline}
+.news .src{font-size:14px; color:var(--ink-soft); font-style:italic}
+.news .why,.news .aff,.news .also{display:block; margin-top:2px}
+.news .also{font-size:14px; color:var(--ink-soft)}
+.news .also a{color:var(--ink-soft)}
+.news .aff{font-size:15px}
+
+/* ---- method and close ---- */
+.cols{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:28px}
+.cols h3{margin:0 0 .3em}
+.cols p{margin:0}
+dl{margin:0; display:grid; grid-template-columns:auto 1fr; gap:4px 14px}
+dt{font-family:var(--f-head); font-weight:600; color:var(--iron)}
+dd{margin:0}
+footer{text-align:center; font-style:italic; color:var(--ink-soft); font-size:15px}
+.closing{text-align:center; font-style:italic; color:var(--blood); font-size:1.25em; margin-top:.8em}
+.sigil{display:block; width:min(110px,28%); height:auto; margin:.9em auto 0}
+
+@media (max-width:680px){ .charts,.cols{grid-template-columns:minmax(0,1fr)} }
+@media (max-width:600px){
+  body{font-size:16px; padding:16px 8px}
+  .pulse{grid-template-columns:repeat(2,1fr)}
+  .pulse div:nth-child(3){border-left:0}
+  .pulse div:nth-child(n+3){border-top:1px solid rgba(58,53,50,.3)}
+  .seal{position:relative; right:auto; top:auto; margin:0 auto 10px; width:64px; height:64px; font-size:9px}
+  .news li{grid-template-columns:minmax(0,1fr)} .imp{justify-self:start; padding:2px 8px}
+}
+@media print{
+  body{background:none; padding:0}
+  .scroll{max-width:none}
+  *{-webkit-print-color-adjust:exact; print-color-adjust:exact}
+}
+.ingr{min-width:17em}.ingr span{white-space:nowrap}
+.langswitch{margin-top:.6em; font-family:var(--f-head); font-size:13px; letter-spacing:.12em; text-transform:uppercase}
+.langswitch a{color:var(--blood); text-decoration:none; border:1px solid var(--blood); padding:3px 10px; border-radius:3px}
+</style>
+</head>
+<body>
+<div class="scroll">
+  <div class="scroll-top"></div>
+  <div class="scroll-body">
+    <header>
+      <div class="seal" id="seal" aria-hidden="true"></div>
+      <h1><img class="logo" src="assets/logo.png" alt="Financial Times Orgrimmar"></h1>
+      <p class="subtitle" id="subtitle"></p>
+      <div class="eyebrow">Auction house ledger · <span id="realm"></span></div>
+      <div class="meta" id="scanmeta"></div>
+      <div class="langswitch"><a href="20261129.de.html" hreflang="de" lang="de">Deutsch</a></div>
+      <div class="pulse" id="pulse"></div>
+    </header>
+
+    <section class="lead">
+      <p class="headline" id="headline"></p>
+      <div class="callout" id="summary"></div>
+      <span class="byline" id="byline"></span>
+    </section>
+
+    <section id="newswrap">
+      <h2>Word from the Front</h2>
+      <p class="lede" id="newslede"></p>
+      <ul class="news" id="news"></ul>
+    </section>
+
+    <section>
+      <h2>Spoils to Seize</h2>
+      <p class="lede" id="buylede"></p>
+      <p class="callout eventwarn" hidden></p>
+      <div class="tbl" id="buywrap"><table id="buy"></table></div>
+    </section>
+
+    <section>
+      <h2>Goods to Unload</h2>
+      <p class="lede" id="selllede"></p>
+      <p class="callout eventwarn" hidden></p>
+      <div class="tbl" id="sellwrap"><table id="sell"></table></div>
+    </section>
+
+    <section id="supplywrap">
+      <h2>Supply Lines</h2>
+      <p class="lede" id="supplylede"></p>
+      <div id="shortwrap"><h3 class="sub">Running short</h3>
+      <div class="tbl"><table id="short"></table></div></div>
+      <div id="glutwrap"><h3 class="sub">Piling up</h3>
+      <div class="tbl"><table id="glut"></table></div></div>
+    </section>
+
+    <section id="outlierwrap">
+      <h2>Out of Line</h2>
+      <p class="lede" id="outlierlede"></p>
+      <div class="tbl"><table id="outliers"></table></div>
+    </section>
+
+    <section>
+      <h2>Where the Gold Lies</h2>
+      <p class="lede">The biggest markets on the auction house right now: lowest price × number listed.</p>
+      <div class="tbl"><table id="markets"></table></div>
+    </section>
+
+    <section id="tradedwrap">
+      <h2>The Busiest Roads</h2>
+      <p class="lede">The most traded wares: estimated units sold per day over the last week, and the gold that changes hands at today’s price. Sales are estimated from listings that vanished before they could expire, so they are a lower bound.</p>
+      <div class="tbl"><table id="traded"></table></div>
+    </section>
+
+    <section id="moverswrap">
+      <h2>Ground Gained and Lost</h2>
+      <p class="lede" id="moverslede"></p>
+      <div class="tbl"><table id="movers"></table></div>
+    </section>
+
+    <section id="flipwrap">
+      <h2>Quick Raids</h2>
+      <p class="lede">Vendor flips: profit without waiting on the market. These listings are usually few and go fast, so check them in game first.</p>
+      <div id="flipAwrap"><h3 class="sub">Buy on the auction house, sell to a vendor</h3>
+      <div class="tbl"><table id="flipA"></table></div></div>
+      <div id="flipBwrap"><h3 class="sub">Buy from a vendor, post on the auction house</h3>
+      <div class="tbl"><table id="flipB"></table></div></div>
+    </section>
+
+    <section id="craftwrap">
+      <h2>From the Workbench</h2>
+      <div id="craftVwrap"><h3 class="sub">Buy the ingredients, sell the craft to a vendor</h3>
+      <p class="lede" id="craftlede"></p>
+      <div class="tbl"><table id="crafted"></table></div></div>
+      <div id="craftAwrap"><h3 class="sub">Buy the ingredients, sell the craft on the auction house</h3>
+      <p class="lede" id="craftahlede"></p>
+      <div class="tbl"><table id="craftedah"></table></div></div>
+    </section>
+
+    <section>
+      <h2>Worth the Grind</h2>
+      <div id="zonewrap"><h3 class="sub">Measured from your own loot</h3>
+      <p class="lede" id="zonelede"></p>
+      <div class="tbl"><table id="zones"></table></div></div>
+      <h3 class="sub" id="farmhead">Your routes</h3>
+      <p class="lede" id="farmlede"></p>
+      <div class="tbl" id="farmwrap"><table id="farm"></table></div>
+      <div id="ideaswrap"><h3 class="sub">The analyst suggests</h3><ul class="ideas" id="ideas"></ul></div>
+    </section>
+
+    <section>
+      <h2>The March of Prices</h2>
+      <p class="lede" id="chartlede"></p>
+      <div class="legend">
+        <span><svg width="26" height="8"><line x1="0" y1="4" x2="26" y2="4" stroke="#3a3532" stroke-width="2"/></svg>Minimum buyout</span>
+        <span><svg width="26" height="8"><line x1="0" y1="4" x2="26" y2="4" stroke="#8b1a1a" stroke-width="1.5" stroke-dasharray="4 3"/></svg>7-day average</span>
+      </div>
+      <div class="charts" id="charts"></div>
+    </section>
+
+    <section id="watchwrap">
+      <h2>Eyes on the Horizon</h2>
+      <ul class="ideas" id="watch"></ul>
+    </section>
+
+    <section>
+      <h2>Rules of Engagement</h2>
+      <div class="cols">
+        <div>
+          <h3>Signals</h3>
+          <dl id="rules"></dl>
+        </div>
+        <div>
+          <h3>Sources</h3>
+          <p id="sources"></p>
+        </div>
+      </div>
+    </section>
+
+    <hr>
+    <footer id="footer"></footer>
+    <p class="closing">Lok’tar ogar.</p>
+    <img class="sigil" src="assets/horde.png" alt="Horde emblem">
+  </div>
+  <div class="scroll-bottom"></div>
+</div>
+
+<script>
+const R = {"realm": "CAMWOW EU4 Realm 5 PvE Horde", "faction": "", "scanDate": "2026-11-29", "generated": "2026-11-29T20:37", "listings": 384579, "uniqueItems": 7215, "index": 0.03, "scanDays": 11, "source": "scan", "demo": false, "wowheadBase": "https://www.wowhead.com/forever", "signals": {"buy_below_ratio": 0.85, "sell_above_ratio": 1.12, "min_listed": 20, "min_price_copper": 500, "max_rows": 10, "min_flip_profit": 5000, "default_sell_chance": 0.5, "margin_of_safety": 1.25, "default_max_units": 5, "shortage_ratio": 0.4, "shortage_days": 1, "glut_ratio": 2.0, "outlier_z": 2.0, "outlier_min_change": 0.1, "event_window_days": 3, "most_traded_min_auctions": 5, "supply_min_days": 4, "curve_max_hours": 2.0, "sales_max_hours": 12.0, "min_sell_chance": 0.05, "crafted_min_profit_per_craft": 10, "crafted_min_total": 2000, "flip_min_sold_auctions": 1, "crafted_ah_min_profit_per_craft": 100, "crafted_ah_min_margin": 1.15, "crafted_ah_market_share": 0.25, "robust": true, "spike_filter_k": 3.0}, "dates": ["2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"], "items": {"14342": {"name": "Mooncloth", "quality": 1, "category": "Cloth", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_fabric_moonrag_01.jpg"}, "10758": {"name": "X'caliboar", "quality": 3, "category": "Sword", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_sword_45.jpg"}, "12808": {"name": "Essence of Undeath", "quality": 2, "category": "Elemental", "icon": "https://wow.zamimg.com/images/wow/icons/medium/spell_shadow_shadetruesight.jpg"}, "252940": {"name": "Pattern: Pristine Scorpid Leggings", "quality": 4, "category": null, "icon": null}, "10766": {"name": "Plaguerot Sprig", "quality": 3, "category": "Wand", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_wand_03.jpg"}, "9744": {"name": "Simple Bands", "quality": 1, "category": "Cloth", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_bracer_10.jpg"}, "10772": {"name": "Glutton's Cleaver", "quality": 3, "category": "Axe", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_axe_23.jpg"}, "251928": {"name": "Torn Insect Wing", "quality": 0, "category": null, "icon": null}, "2077": {"name": "Magician Staff", "quality": 2, "category": "Staff", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_wand_06.jpg"}, "2589": {"name": "Linen Cloth", "quality": 1, "category": "Cloth", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_fabric_linen_01.jpg"}, "2592": {"name": "Wool Cloth", "quality": 1, "category": "Cloth", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_fabric_wool_01.jpg"}, "6691": {"name": "Swinetusk Shank", "quality": 3, "category": "Dagger", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_misc_bone_06.jpg"}, "7721": {"name": "Hand of Righteousness", "quality": 3, "category": "Mace", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_hammer_02.jpg"}, "7723": {"name": "Mograine's Might", "quality": 3, "category": "Mace", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_mace_13.jpg"}, "9774": {"name": "Greenweave Vest", "quality": 2, "category": "Cloth", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_chest_cloth_15.jpg"}, "15407": {"name": "Cured Rugged Hide", "quality": 1, "category": "Leather", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_misc_pelt_bear_03.jpg"}, "249391": {"name": "Pyrite", "quality": 2, "category": null, "icon": null}, "15409": {"name": "Refined Deeprock Salt", "quality": 1, "category": "Leather", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_misc_dust_01.jpg"}, "1074": {"name": "Hard Spider Leg Tip", "quality": 0, "category": "Junk", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_misc_monsterspidercarapace_01.jpg"}, "249399": {"name": "Frilled Lichen", "quality": 2, "category": null, "icon": null}, "15417": {"name": "Devilsaur Leather", "quality": 1, "category": "Leather", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_misc_pelt_03.jpg"}, "254013": {"name": "Earthen Silk Slippers", "quality": 2, "category": null, "icon": null}, "252483": {"name": "Dawn Armor", "quality": 4, "category": null, "icon": null}, "252484": {"name": "Timbermaw Tunic", "quality": 4, "category": null, "icon": null}, "252487": {"name": "Mystic Rugged Armor Kit", "quality": 2, "category": null, "icon": null}, "12360": {"name": "Arcanite Bar", "quality": 2, "category": "Metal & Stone", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_misc_stonetablet_05.jpg"}, "12359": {"name": "Thorium Bar", "quality": 1, "category": "Metal & Stone", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_ingot_07.jpg"}, "2632": {"name": "Curved Dagger", "quality": 2, "category": "Dagger", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_weapon_shortblade_01.jpg"}, "12363": {"name": "Arcane Crystal", "quality": 2, "category": "Simple", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_misc_gem_topaz_01.jpg"}, "2654": {"name": "Flimsy Chain Pants", "quality": 0, "category": "Mail", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_pants_03.jpg"}, "272998": {"name": "Bone Knuckles", "quality": 3, "category": null, "icon": null}, "3180": {"name": "Flecked Raptor Scale", "quality": 0, "category": "Junk", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_misc_monsterscales_01.jpg"}, "3182": {"name": "Spider's Silk", "quality": 1, "category": "Cloth", "icon": "https://wow.zamimg.com/images/wow/icons/medium/spell_nature_web.jpg"}, "2672": {"name": "Stringy Wolf Meat", "quality": 1, "category": "Meat", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_misc_food_14.jpg"}, "7282": {"name": "Light Leather Pants", "quality": 2, "category": "Leather", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_pants_02.jpg"}, "7283": {"name": "Black Whelp Cloak", "quality": 2, "category": "Cloth", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_misc_monsterscales_03.jpg"}, "12405": {"name": "Thorium Armor", "quality": 2, "category": "Plate", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_chest_plate08.jpg"}, "3191": {"name": "Arced War Axe", "quality": 3, "category": "Axe", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_axe_06.jpg"}, "2169": {"name": "Buzzer Blade", "quality": 3, "category": "Dagger", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_weapon_shortblade_05.jpg"}, "274044": {"name": "Twisted Fire Totem", "quality": 1, "category": null, "icon": null}, "3201": {"name": "Barbarian War Axe", "quality": 2, "category": "Axe", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_axe_17.jpg"}, "1155": {"name": "Rod of the Sleepwalker", "quality": 3, "category": "Staff", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_staff_06.jpg"}, "273028": {"name": "Reliquary Mantle", "quality": 3, "category": null, "icon": null}, "251525": {"name": "Savory Whimsyfin Delight", "quality": 1, "category": null, "icon": null}, "16006": {"name": "Delicate Arcanite Converter", "quality": 1, "category": "Parts", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_gizmo_07.jpg"}, "4231": {"name": "Cured Light Hide", "quality": 1, "category": "Leather", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_misc_pelt_wolf_01.jpg"}, "3206": {"name": "Cavalier Two-hander", "quality": 2, "category": "Sword", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_sword_20.jpg"}, "4234": {"name": "Heavy Leather", "quality": 1, "category": "Leather", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_misc_leatherscrap_07.jpg"}, "4235": {"name": "Heavy Hide", "quality": 1, "category": "Leather", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_misc_pelt_wolf_ruin_03.jpg"}, "273037": {"name": "Felbough Arm", "quality": 3, "category": null, "icon": null}, "4238": {"name": "Linen Bag", "quality": 1, "category": "Bag", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_misc_bag_01.jpg"}, "1679": {"name": "Korg Bat", "quality": 2, "category": "Mace", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_mace_01.jpg"}, "273040": {"name": "Spine of the Devourer", "quality": 3, "category": null, "icon": null}, "11409": {"name": "Bear Organ", "quality": 0, "category": "Junk", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_misc_food_17.jpg"}, "3730": {"name": "Big Bear Meat", "quality": 1, "category": "Meat", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_misc_food_14.jpg"}, "11411": {"name": "Large Bear Bone", "quality": 0, "category": "Mace", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_misc_bone_01.jpg"}, "4753": {"name": "Bronze Feather", "quality": 1, "category": "Quest", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_feather_14.jpg"}, "1686": {"name": "Bristly Whisker", "quality": 0, "category": "Junk", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_misc_monstertail_03.jpg"}, "5785": {"name": "Thick Murloc Scale", "quality": 1, "category": "Leather", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_misc_monsterscales_03.jpg"}, "13466": {"name": "Plaguebloom", "quality": 1, "category": "Herb", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_misc_herb_plaguebloom.jpg"}, "13468": {"name": "Black Lotus", "quality": 2, "category": "Herb", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_misc_herb_blacklotus.jpg"}, "15519": {"name": "Spiked Chain Cloak", "quality": 2, "category": "Cloth", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_misc_cape_20.jpg"}, "2211": {"name": "Bent Large Shield", "quality": 0, "category": "Shield", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_shield_09.jpg"}, "274598": {"name": "Bloodslash Axe", "quality": 3, "category": null, "icon": null}, "4775": {"name": "Cracked Bill", "quality": 0, "category": "Junk", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_misc_birdbeck_01.jpg"}, "274601": {"name": "Harpoon of Command", "quality": 3, "category": null, "icon": null}, "16042": {"name": "Schematic: Thorium Widget", "quality": 1, "category": "Engineering", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_scroll_03.jpg"}, "6826": {"name": "Brilliant Scale", "quality": 0, "category": "Junk", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_misc_monsterscales_01.jpg"}, "10413": {"name": "Gloves of the Fang", "quality": 3, "category": "Leather", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_gauntlets_18.jpg"}, "13486": {"name": "Recipe: Transmute Undeath to Water", "quality": 2, "category": "Alchemy", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_scroll_06.jpg"}, "274606": {"name": "Bloodspine Staff", "quality": 3, "category": null, "icon": null}, "1710": {"name": "Greater Healing Potion", "quality": 1, "category": "Potion", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_potion_52.jpg"}, "13493": {"name": "Recipe: Greater Arcane Elixir", "quality": 2, "category": "Alchemy", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_scroll_06.jpg"}, "1206": {"name": "Moss Agate", "quality": 2, "category": "Simple", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_misc_gem_emerald_02.jpg"}, "252605": {"name": "Black Dragonscale Helm", "quality": 4, "category": null, "icon": null}, "15053": {"name": "Volcanic Breastplate", "quality": 2, "category": "Leather", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_chest_leather_07.jpg"}, "11981": {"name": "Lead Band", "quality": 2, "category": "Miscellaneous", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_jewelry_ring_01.jpg"}, "13519": {"name": "Recipe: Flask of the Titans", "quality": 2, "category": "Alchemy", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_scroll_06.jpg"}, "13520": {"name": "Recipe: Flask of Distilled Wisdom", "quality": 2, "category": "Alchemy", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_scroll_06.jpg"}, "13521": {"name": "Recipe: Flask of Supreme Power", "quality": 2, "category": "Alchemy", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_scroll_06.jpg"}, "250065": {"name": "Savory Stag Sliders", "quality": 1, "category": null, "icon": null}, "4306": {"name": "Silk Cloth", "quality": 1, "category": "Cloth", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_fabric_silk_01.jpg"}, "4304": {"name": "Thick Leather", "quality": 1, "category": "Leather", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_misc_leatherscrap_08.jpg"}, "11985": {"name": "Cerulean Ring", "quality": 2, "category": "Miscellaneous", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_jewelry_ring_08.jpg"}, "2765": {"name": "Hunting Knife", "quality": 0, "category": "Dagger", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_weapon_shortblade_15.jpg"}, "2770": {"name": "Copper Ore", "quality": 1, "category": "Metal & Stone", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_ore_copper_01.jpg"}, "281300": {"name": "Blisterweed", "quality": 1, "category": null, "icon": null}, "2782": {"name": "Mishandled Recurve Bow", "quality": 0, "category": "Bow", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_weapon_bow_03.jpg"}, "14047": {"name": "Runecloth", "quality": 1, "category": "Cloth", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_fabric_purplefire_01.jpg"}, "273121": {"name": "Blueprint: Sewing Machine", "quality": 2, "category": null, "icon": null}, "3299": {"name": "Fractured Canine", "quality": 0, "category": "Junk", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_misc_bone_08.jpg"}, "2276": {"name": "Swampwalker Boots", "quality": 3, "category": "Leather", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_boots_09.jpg"}, "18662": {"name": "Heavy Leather Ball", "quality": 1, "category": "Other", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_misc_throwingball_01.jpg"}, "9446": {"name": "Electrocutioner Leg", "quality": 3, "category": "Sword", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_sword_30.jpg"}, "262888": {"name": "Sealed Journeyman's Writ", "quality": 3, "category": null, "icon": null}, "9449": {"name": "Manual Crowd Pummeler", "quality": 3, "category": "Mace", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_mace_14.jpg"}, "6889": {"name": "Small Egg", "quality": 1, "category": "Meat", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_egg_01.jpg"}, "262889": {"name": "Sealed Expert's Writ", "quality": 3, "category": null, "icon": null}, "9452": {"name": "Hydrocane", "quality": 3, "category": "Staff", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_staff_15.jpg"}, "255728": {"name": "Manual: Potent Anti-Venom", "quality": 2, "category": null, "icon": null}, "4338": {"name": "Mageweave Cloth", "quality": 1, "category": "Cloth", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_fabric_mageweave_01.jpg"}, "6909": {"name": "Strike of the Hydra", "quality": 3, "category": "Sword", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_sword_42.jpg"}, "769": {"name": "Chunk of Boar Meat", "quality": 1, "category": "Meat", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_misc_food_14.jpg"}, "286978": {"name": "Rotmender's Garb", "quality": 3, "category": null, "icon": null}, "286979": {"name": "Rotmender's Gloves", "quality": 3, "category": null, "icon": null}, "4865": {"name": "Ruined Pelt", "quality": 0, "category": "Junk", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_misc_pelt_wolf_ruin_04.jpg"}, "286981": {"name": "Death Bindings", "quality": 3, "category": null, "icon": null}, "16647": {"name": "Shredder Operating Manual - Page 3", "quality": 1, "category": "Quest", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_misc_note_06.jpg"}, "3852": {"name": "Golden Iron Destroyer", "quality": 2, "category": "Mace", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_hammer_04.jpg"}, "275724": {"name": "Hexed Pendant", "quality": 2, "category": null, "icon": null}, "2318": {"name": "Light Leather", "quality": 1, "category": "Leather", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_misc_leatherscrap_03.jpg"}, "2319": {"name": "Medium Leather", "quality": 1, "category": "Leather", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_misc_leatherscrap_05.jpg"}, "2320": {"name": "Coarse Thread", "quality": 1, "category": "Cloth", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_fabric_linen_03.jpg"}, "2321": {"name": "Fine Thread", "quality": 1, "category": "Cloth", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_fabric_wool_02.jpg"}, "1818": {"name": "Standard Claymore", "quality": 0, "category": "Sword", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_sword_06.jpg"}, "14107": {"name": "Felcloth Pants", "quality": 2, "category": "Cloth", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_pants_06.jpg"}, "277278": {"name": "Handful of Cattails", "quality": 1, "category": null, "icon": null}, "277279": {"name": "Speargrass Cuttings", "quality": 1, "category": null, "icon": null}, "1826": {"name": "Rock Maul", "quality": 0, "category": "Mace", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_hammer_09.jpg"}, "1828": {"name": "Stone War Axe", "quality": 0, "category": "Axe", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_axe_20.jpg"}, "7461": {"name": "Knight's Bracers", "quality": 2, "category": "Mail", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_bracer_07.jpg"}, "6444": {"name": "Forked Tongue", "quality": 0, "category": "Junk", "icon": "https://wow.zamimg.com/images/wow/icons/medium/spell_nature_guardianward.jpg"}, "14145": {"name": "Cursed Felblade", "quality": 3, "category": "Sword", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_weapon_shortblade_12.jpg"}, "211269": {"name": "Primitive Drawing", "quality": 1, "category": null, "icon": null}, "6472": {"name": "Stinging Viper", "quality": 3, "category": "Mace", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_wand_10.jpg"}, "14155": {"name": "Mooncloth Bag", "quality": 2, "category": "Bag", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_misc_bag_14.jpg"}, "16203": {"name": "Greater Eternal Essence", "quality": 2, "category": "Enchanting", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_enchant_essenceeternallarge.jpg"}, "5963": {"name": "Barbaric Leggings", "quality": 2, "category": "Leather", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_pants_12.jpg"}, "16215": {"name": "Formula: Enchant Boots - Greater Stamina", "quality": 2, "category": "Enchanting", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_misc_note_01.jpg"}, "1370": {"name": "Ragged Leather Bracers", "quality": 0, "category": "Leather", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_bracer_10.jpg"}, "1372": {"name": "Ragged Cloak", "quality": 0, "category": "Cloth", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_misc_cape_10.jpg"}, "863": {"name": "Gloom Reaper", "quality": 2, "category": "Axe", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_axe_08.jpg"}, "16224": {"name": "Formula: Enchant Cloak - Superior Defense", "quality": 1, "category": "Enchanting", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_misc_note_01.jpg"}, "252772": {"name": "Pattern: Trapper's Leather Armor", "quality": 3, "category": null, "icon": null}, "16745": {"name": "Warsong Axe Shipment", "quality": 1, "category": "Quest", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_crate_01.jpg"}, "22384": {"name": "Persuader", "quality": 4, "category": "Mace", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_hammer_08.jpg"}, "271216": {"name": "Scepter of the Abandoned", "quality": 3, "category": null, "icon": null}, "16242": {"name": "Formula: Enchant Chest - Major Mana", "quality": 2, "category": "Enchanting", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_misc_note_01.jpg"}, "271218": {"name": "Vileblood Scimitar", "quality": 3, "category": null, "icon": null}, "22390": {"name": "Plans: Persuader", "quality": 4, "category": "Blacksmithing", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_scroll_05.jpg"}, "16252": {"name": "Formula: Enchant Weapon - Crusader", "quality": 2, "category": "Enchanting", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_misc_note_01.jpg"}, "10620": {"name": "Thorium Ore", "quality": 1, "category": "Metal & Stone", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_ore_thorium_02.jpg"}, "16254": {"name": "Formula: Enchant Weapon - Lifestealing", "quality": 3, "category": "Enchanting", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_misc_note_01.jpg"}, "11982": {"name": "Viridian Band", "quality": 2, "category": "Miscellaneous", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_jewelry_ring_13.jpg"}, "248705": {"name": "Waylaid Crate: Journeyman Fabrics", "quality": 2, "category": null, "icon": null}, "15243": {"name": "Deadly Kris", "quality": 2, "category": "Dagger", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_weapon_shortblade_01.jpg"}, "2447": {"name": "Peacebloom", "quality": 1, "category": "Herb", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_misc_flower_02.jpg"}, "2449": {"name": "Earthroot", "quality": 1, "category": "Herb", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_misc_herb_07.jpg"}, "2450": {"name": "Briarthorn", "quality": 1, "category": "Herb", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_misc_root_01.jpg"}, "273297": {"name": "Goblin Hammer", "quality": 3, "category": null, "icon": null}, "15764": {"name": "Pattern: Stormshroud Shoulders", "quality": 3, "category": "Leatherworking", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_scroll_03.jpg"}, "2452": {"name": "Swiftthistle", "quality": 1, "category": "Herb", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_misc_herb_04.jpg"}, "7067": {"name": "Elemental Earth", "quality": 1, "category": "Elemental", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_ore_iron_01.jpg"}, "7068": {"name": "Elemental Fire", "quality": 1, "category": "Elemental", "icon": "https://wow.zamimg.com/images/wow/icons/medium/spell_fire_fire.jpg"}, "15259": {"name": "Hefty Battlehammer", "quality": 2, "category": "Mace", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_hammer_16.jpg"}, "7080": {"name": "Essence of Water", "quality": 2, "category": "Elemental", "icon": "https://wow.zamimg.com/images/wow/icons/medium/spell_nature_acid_01.jpg"}, "11178": {"name": "Large Radiant Shard", "quality": 3, "category": "Enchanting", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_enchant_shardradientlarge.jpg"}, "273841": {"name": "Twilight Maul", "quality": 3, "category": null, "icon": null}, "2996": {"name": "Bolt of Linen Cloth", "quality": 1, "category": "Cloth", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_fabric_linen_02.jpg"}, "1465": {"name": "Tigerbane", "quality": 2, "category": "Dagger", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_weapon_shortblade_15.jpg"}, "7099": {"name": "Severed Pincer", "quality": 0, "category": "Junk", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_misc_birdbeck_02.jpg"}, "277952": {"name": "Smooth Boulder", "quality": 1, "category": null, "icon": null}, "1476": {"name": "Snapped Spider Limb", "quality": 0, "category": "Junk", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_misc_monsterspidercarapace_01.jpg"}, "1991": {"name": "Goblin Power Shovel", "quality": 2, "category": "Mace", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_misc_shovel_02.jpg"}, "4555": {"name": "Thick Scaly Tail", "quality": 0, "category": "Junk", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_misc_monsterscales_04.jpg"}, "4048": {"name": "Emblazoned Hat", "quality": 2, "category": "Leather", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_helmet_15.jpg"}, "6610": {"name": "Sage's Robe", "quality": 2, "category": "Cloth", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_chest_cloth_19.jpg"}, "4566": {"name": "Sturdy Quarterstaff", "quality": 2, "category": "Staff", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_staff_08.jpg"}, "11226": {"name": "Formula: Enchant Gloves - Riding Skill", "quality": 2, "category": "Enchanting", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_misc_note_01.jpg"}, "254432": {"name": "Carved Centaur Totem", "quality": 2, "category": null, "icon": null}, "2025": {"name": "Bearded Axe", "quality": 1, "category": "Axe", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_axe_03.jpg"}, "6633": {"name": "Butcher's Slicer", "quality": 3, "category": "Sword", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_sword_16.jpg"}, "4585": {"name": "Dripping Spider Mandible", "quality": 0, "category": "Junk", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_misc_monsterspidercarapace_01.jpg"}, "8169": {"name": "Thick Hide", "quality": 1, "category": "Leather", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_misc_pelt_bear_ruin_01.jpg"}, "18414": {"name": "Pattern: Belt of the Archmage", "quality": 4, "category": "Tailoring", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_scroll_04.jpg"}, "5117": {"name": "Vibrant Plume", "quality": 1, "category": "Quest", "icon": "https://wow.zamimg.com/images/wow/icons/medium/inv_feather_12.jpg"}}, "stats": {"14342": {"item_id": 14342, "last": 660172, "avg7": 419799, "ratio": 1.5726, "qty": 107, "trend14": 0.3203, "volatility": 0.3654, "avg3": 419799, "avg14": null, "z": null, "liquidity": "C"}, "12808": {"item_id": 12808, "last": 2406, "avg7": 3359, "ratio": 0.7163, "qty": 1303, "trend14": -0.7594, "volatility": 1.0802, "avg3": 2899, "avg14": null, "z": null, "liquidity": "C"}, "252940": {"item_id": 252940, "last": 1209850, "avg7": 749899, "ratio": 1.6134, "qty": 12, "trend14": -0.1934, "volatility": 0.7182, "avg3": 609898, "avg14": null, "z": null, "liquidity": "C"}, "15407": {"item_id": 15407, "last": 225273, "avg7": 278459, "ratio": 0.809, "qty": 277, "trend14": -0.3564, "volatility": 0.2089, "avg3": 316290, "avg14": null, "z": null, "liquidity": "C"}, "15409": {"item_id": 15409, "last": 416931, "avg7": 479998, "ratio": 0.8686, "qty": 273, "trend14": -0.3045, "volatility": 0.3657, "avg3": 588028, "avg14": null, "z": null, "liquidity": "C"}, "249399": {"item_id": 249399, "last": 4153, "avg7": 2092, "ratio": 1.9852, "qty": 1169, "trend14": 17.2149, "volatility": 0.2838, "avg3": 3335, "avg14": null, "z": null, "liquidity": "C"}, "15417": {"item_id": 15417, "last": 7565, "avg7": 6790, "ratio": 1.1141, "qty": 1485, "trend14": -0.9012, "volatility": 0.5233, "avg3": 6500, "avg14": null, "z": null, "liquidity": "C"}, "254013": {"item_id": 254013, "last": 13600, "avg7": 8800, "ratio": 1.5455, "qty": 1, "trend14": -0.7463, "volatility": 0.4292, "avg3": 8499, "avg14": null, "z": null, "liquidity": "C"}, "252483": {"item_id": 252483, "last": 2847600, "avg7": 3409859, "ratio": 0.8351, "qty": 23, "trend14": -0.2112, "volatility": 0.0652, "avg3": 3209823, "avg14": null, "z": null, "liquidity": "C"}, "252484": {"item_id": 252484, "last": 1950020, "avg7": 2579800, "ratio": 0.7559, "qty": 29, "trend14": -0.4427, "volatility": 0.0591, "avg3": 2280000, "avg14": null, "z": null, "liquidity": "C"}, "252487": {"item_id": 252487, "last": 71966, "avg7": 59998, "ratio": 1.1995, "qty": 227, "trend14": -0.6575, "volatility": 0.3183, "avg3": 59998, "avg14": null, "z": null, "liquidity": "C"}, "12360": {"item_id": 12360, "last": 389993, "avg7": 466655, "ratio": 0.8357, "qty": 147, "trend14": -0.5568, "volatility": 0.3616, "avg3": 439899, "avg14": null, "z": null, "liquidity": "C"}, "12359": {"item_id": 12359, "last": 2160, "avg7": 2536, "ratio": 0.8517, "qty": 9242, "trend14": -0.5404, "volatility": 0.3287, "avg3": 2536, "avg14": null, "z": null, "liquidity": "C"}, "12363": {"item_id": 12363, "last": 137983, "avg7": 132471, "ratio": 1.0416, "qty": 225, "trend14": -0.6461, "volatility": 0.4008, "avg3": 134233, "avg14": null, "z": null, "liquidity": "C"}, "3182": {"item_id": 3182, "last": 1124, "avg7": 979, "ratio": 1.1481, "qty": 695, "trend14": -0.4372, "volatility": 0.2048, "avg3": 1117, "avg14": null, "z": null, "liquidity": "C"}, "7283": {"item_id": 7283, "last": 2825, "avg7": 5769, "ratio": 0.4896, "qty": 3, "trend14": -0.7408, "volatility": 0.9048, "avg3": 2540, "avg14": null, "z": null, "liquidity": "C"}, "12405": {"item_id": 12405, "last": 19305, "avg7": 25500, "ratio": 0.7571, "qty": 1, "trend14": -0.776, "volatility": 0.4314, "avg3": 24766, "avg14": null, "z": null, "liquidity": "C"}, "251525": {"item_id": 251525, "last": 900, "avg7": 899, "ratio": 1.0011, "qty": 53, "trend14": -0.88, "volatility": 0.3594, "avg3": 925, "avg14": null, "z": null, "liquidity": "C"}, "16006": {"item_id": 16006, "last": 431239, "avg7": 525999, "ratio": 0.8198, "qty": 93, "trend14": -0.5155, "volatility": 0.0463, "avg3": 499998, "avg14": null, "z": null, "liquidity": "C"}, "4235": {"item_id": 4235, "last": 1272, "avg7": 1041, "ratio": 1.2219, "qty": 1692, "trend14": -0.8728, "volatility": 0.4533, "avg3": 1015, "avg14": null, "z": null, "liquidity": "C"}, "5785": {"item_id": 5785, "last": 500, "avg7": 500, "ratio": 1.0, "qty": 108, "trend14": -0.1438, "volatility": 0.0491, "avg3": 500, "avg14": null, "z": null, "liquidity": "C"}, "13466": {"item_id": 13466, "last": 1834, "avg7": 2199, "ratio": 0.834, "qty": 4417, "trend14": -0.8641, "volatility": 0.2986, "avg3": 2126, "avg14": null, "z": null, "liquidity": "C"}, "13468": {"item_id": 13468, "last": 93098, "avg7": 81455, "ratio": 1.1429, "qty": 172, "trend14": -0.7672, "volatility": 0.3471, "avg3": 81455, "avg14": null, "z": null, "liquidity": "C"}, "16042": {"item_id": 16042, "last": 17538, "avg7": 17594, "ratio": 0.9968, "qty": 12, "trend14": 0.7538, "volatility": 0.1593, "avg3": 17594, "avg14": null, "z": null, "liquidity": "C"}, "13486": {"item_id": 13486, "last": 1483333, "avg7": 1269932, "ratio": 1.168, "qty": 13, "trend14": -0.0144, "volatility": 0.4803, "avg3": 930000, "avg14": null, "z": null, "liquidity": "C"}, "13493": {"item_id": 13493, "last": 1794674, "avg7": 1350000, "ratio": 1.3294, "qty": 14, "trend14": -0.2821, "volatility": 0.2884, "avg3": 1350000, "avg14": null, "z": null, "liquidity": "C"}, "1206": {"item_id": 1206, "last": 656, "avg7": 684, "ratio": 0.9591, "qty": 520, "trend14": 0.6318, "volatility": 0.1231, "avg3": 703, "avg14": null, "z": null, "liquidity": "C"}, "252605": {"item_id": 252605, "last": 1756950, "avg7": 2683333, "ratio": 0.6548, "qty": 14, "trend14": -0.5385, "volatility": 0.2114, "avg3": 2683333, "avg14": null, "z": null, "liquidity": "C"}, "15053": {"item_id": 15053, "last": 100000, "avg7": 129900, "ratio": 0.7698, "qty": 1, "trend14": -0.2852, "volatility": 0.5012, "avg3": 119900, "avg14": null, "z": null, "liquidity": "C"}, "13519": {"item_id": 13519, "last": 1299997, "avg7": 1499900, "ratio": 0.8667, "qty": 18, "trend14": -0.935, "volatility": 0.111, "avg3": 1499900, "avg14": null, "z": null, "liquidity": "C"}, "13520": {"item_id": 13520, "last": 747857, "avg7": 692900, "ratio": 1.0793, "qty": 35, "trend14": -0.2471, "volatility": 0.3069, "avg3": 549800, "avg14": null, "z": null, "liquidity": "C"}, "13521": {"item_id": 13521, "last": 1060000, "avg7": 878800, "ratio": 1.2062, "qty": 33, "trend14": -0.576, "volatility": 0.2882, "avg3": 699900, "avg14": null, "z": null, "liquidity": "C"}, "250065": {"item_id": 250065, "last": 625, "avg7": 845, "ratio": 0.7396, "qty": 44, "trend14": -0.5, "volatility": 0.2791, "avg3": 649, "avg14": null, "z": null, "liquidity": "C"}, "4304": {"item_id": 4304, "last": 728, "avg7": 641, "ratio": 1.1357, "qty": 16754, "trend14": -0.3412, "volatility": 0.2141, "avg3": 651, "avg14": null, "z": null, "liquidity": "C"}, "14047": {"item_id": 14047, "last": 499, "avg7": 584, "ratio": 0.8545, "qty": 13941, "trend14": -0.8337, "volatility": 0.3057, "avg3": 568, "avg14": null, "z": null, "liquidity": "C"}, "273121": {"item_id": 273121, "last": 829999, "avg7": 2946498, "ratio": 0.2817, "qty": 10, "trend14": -0.7629, "volatility": 0.1724, "avg3": 2492998, "avg14": null, "z": null, "liquidity": "C"}, "18662": {"item_id": 18662, "last": 710, "avg7": 827, "ratio": 0.8585, "qty": 113, "trend14": -0.9165, "volatility": 0.4377, "avg3": 827, "avg14": null, "z": null, "liquidity": "C"}, "262888": {"item_id": 262888, "last": 4550, "avg7": 4509, "ratio": 1.0091, "qty": 373, "trend14": -0.4191, "volatility": 0.9731, "avg3": 4691, "avg14": null, "z": null, "liquidity": "C"}, "6889": {"item_id": 6889, "last": 665, "avg7": 139, "ratio": 4.7842, "qty": 4705, "trend14": 12.5714, "volatility": 0.5167, "avg3": 139, "avg14": null, "z": null, "liquidity": "C"}, "262889": {"item_id": 262889, "last": 3610, "avg7": 3529, "ratio": 1.023, "qty": 935, "trend14": 0.2359, "volatility": 0.3432, "avg3": 3697, "avg14": null, "z": null, "liquidity": "C"}, "255728": {"item_id": 255728, "last": 1950, "avg7": 1700, "ratio": 1.1471, "qty": 65, "trend14": -0.96, "volatility": 0.5686, "avg3": 1754, "avg14": null, "z": null, "liquidity": "C"}, "3852": {"item_id": 3852, "last": 14500, "avg7": 13750, "ratio": 1.0545, "qty": 1, "trend14": -0.413, "volatility": 0.4561, "avg3": 12999, "avg14": null, "z": null, "liquidity": "C"}, "14107": {"item_id": 14107, "last": 55555, "avg7": 57099, "ratio": 0.973, "qty": 4, "trend14": -0.2063, "volatility": 0.1462, "avg3": 50942, "avg14": null, "z": null, "liquidity": "C"}, "14155": {"item_id": 14155, "last": 729116, "avg7": 598232, "ratio": 1.2188, "qty": 37, "trend14": 0.2154, "volatility": 0.1056, "avg3": 659450, "avg14": null, "z": null, "liquidity": "C"}, "16203": {"item_id": 16203, "last": 33969, "avg7": 26498, "ratio": 1.2819, "qty": 519, "trend14": 0.1361, "volatility": 0.1594, "avg3": 26498, "avg14": null, "z": null, "liquidity": "C"}, "5963": {"item_id": 5963, "last": 3168, "avg7": 3270, "ratio": 0.9688, "qty": 41, "trend14": -0.3664, "volatility": 0.085, "avg3": 3200, "avg14": null, "z": null, "liquidity": "C"}, "16215": {"item_id": 16215, "last": 13946, "avg7": 14962, "ratio": 0.9321, "qty": 43, "trend14": -0.8255, "volatility": 0.6412, "avg3": 14962, "avg14": null, "z": null, "liquidity": "C"}, "16224": {"item_id": 16224, "last": 404848, "avg7": 200000, "ratio": 2.0242, "qty": 11, "trend14": 1.0242, "volatility": 0.1637, "avg3": 200000, "avg14": null, "z": null, "liquidity": "C"}, "252772": {"item_id": 252772, "last": 5474, "avg7": 4783, "ratio": 1.1445, "qty": 126, "trend14": -0.3157, "volatility": 0.5656, "avg3": 5007, "avg14": null, "z": null, "liquidity": "C"}, "16242": {"item_id": 16242, "last": 1716665, "avg7": 1149100, "ratio": 1.4939, "qty": 9, "trend14": 0.7196, "volatility": 0.3582, "avg3": 1299900, "avg14": null, "z": null, "liquidity": "C"}, "22390": {"item_id": 22390, "last": 1200000, "avg7": 1963333, "ratio": 0.6112, "qty": 12, "trend14": -0.94, "volatility": 0.6799, "avg3": 1040000, "avg14": null, "z": null, "liquidity": "C"}, "16252": {"item_id": 16252, "last": 3714998, "avg7": 3304847, "ratio": 1.1241, "qty": 15, "trend14": 0.532, "volatility": 0.1015, "avg3": 3304847, "avg14": null, "z": null, "liquidity": "C"}, "10620": {"item_id": 10620, "last": 1987, "avg7": 2031, "ratio": 0.9783, "qty": 7029, "trend14": -0.7792, "volatility": 0.4403, "avg3": 2283, "avg14": null, "z": null, "liquidity": "C"}, "16254": {"item_id": 16254, "last": 499999, "avg7": 849999, "ratio": 0.5882, "qty": 13, "trend14": -0.7143, "volatility": 0.2558, "avg3": 780000, "avg14": null, "z": null, "liquidity": "C"}, "248705": {"item_id": 248705, "last": 6057, "avg7": 4809, "ratio": 1.2595, "qty": 391, "trend14": -0.2429, "volatility": 0.443, "avg3": 6456, "avg14": null, "z": null, "liquidity": "C"}, "15764": {"item_id": 15764, "last": 409400, "avg7": 491566, "ratio": 0.8328, "qty": 1, "trend14": -0.3002, "volatility": 0.3225, "avg3": 483233, "avg14": null, "z": null, "liquidity": "C"}, "7067": {"item_id": 7067, "last": 3101, "avg7": 1843, "ratio": 1.6826, "qty": 886, "trend14": 0.6862, "volatility": 0.2004, "avg3": 2683, "avg14": null, "z": null, "liquidity": "C"}, "7068": {"item_id": 7068, "last": 4955, "avg7": 3107, "ratio": 1.5948, "qty": 436, "trend14": -0.2604, "volatility": 0.5214, "avg3": 4039, "avg14": null, "z": null, "liquidity": "C"}, "7080": {"item_id": 7080, "last": 58722, "avg7": 44276, "ratio": 1.3263, "qty": 860, "trend14": 0.1582, "volatility": 0.1071, "avg3": 44276, "avg14": null, "z": null, "liquidity": "C"}, "11178": {"item_id": 11178, "last": 22498, "avg7": 18102, "ratio": 1.2428, "qty": 721, "trend14": -0.7441, "volatility": 0.4751, "avg3": 18102, "avg14": null, "z": null, "liquidity": "C"}, "11226": {"item_id": 11226, "last": 99922, "avg7": 102488, "ratio": 0.975, "qty": 25, "trend14": -0.2863, "volatility": 0.5225, "avg3": 102488, "avg14": null, "z": null, "liquidity": "C"}, "8169": {"item_id": 8169, "last": 524, "avg7": 535, "ratio": 0.9794, "qty": 1052, "trend14": -0.9345, "volatility": 0.4325, "avg3": 535, "avg14": null, "z": null, "liquidity": "C"}, "18414": {"item_id": 18414, "last": 2499833, "avg7": 1872550, "ratio": 1.335, "qty": 5, "trend14": 0.4243, "volatility": 0.1984, "avg3": 1990000, "avg14": null, "z": null, "liquidity": "C"}}, "prices": {"14342": 660172, "12808": 2406, "252940": 1209850, "9744": 140049, "251928": 100, "2077": 5990, "2589": 25, "2592": 179, "9774": 1377, "15407": 225273, "249391": 279, "15409": 416931, "1074": 490, "249399": 4153, "15417": 7565, "254013": 13600, "252483": 2847600, "252484": 1950020, "252487": 71966, "12360": 389993, "12359": 2160, "2632": 1435, "12363": 137983, "2654": 154, "3180": 168, "3182": 1124, "2672": 119, "7282": 594, "7283": 2825, "12405": 19305, "3201": 4500, "251525": 900, "16006": 431239, "4231": 128, "3206": 4574, "4234": 226, "4235": 1272, "4238": 200, "1679": 12000, "11409": 504, "3730": 256, "11411": 1490, "1686": 732, "5785": 500, "13466": 1834, "13468": 93098, "15519": 899, "2211": 387, "4775": 28, "16042": 17538, "6826": 548, "10413": 8493, "13486": 1483333, "1710": 198, "13493": 1794674, "1206": 656, "252605": 1756950, "15053": 100000, "11981": 9949, "13519": 1299997, "13520": 747857, "13521": 1060000, "250065": 625, "4306": 200, "4304": 728, "11985": 4455, "2765": 810, "2770": 177, "2782": 789, "14047": 499, "273121": 829999, "3299": 200, "2276": 28900, "18662": 710, "262888": 4550, "6889": 665, "262889": 3610, "255728": 1950, "4338": 453, "769": 129, "286978": 5562, "286979": 3498, "4865": 47, "286981": 1775, "16647": 300, "3852": 14500, "275724": 473, "2318": 42, "2319": 108, "2320": 13, "2321": 116, "1818": 1270, "14107": 55555, "1826": 1760, "1828": 1608, "7461": 2753, "6444": 228, "14155": 729116, "16203": 33969, "5963": 3168, "16215": 13946, "1370": 287, "1372": 211, "863": 8956, "16224": 404848, "252772": 5474, "22384": 8689999, "16242": 1716665, "22390": 1200000, "16252": 3714998, "10620": 1987, "16254": 499999, "11982": 3591, "248705": 6057, "15243": 7878, "2447": 78, "2449": 133, "2450": 170, "15764": 409400, "2452": 368, "7067": 3101, "7068": 4955, "15259": 3297, "7080": 58722, "11178": 22498, "2996": 53, "1465": 9815, "7099": 100, "1476": 50, "1991": 13701, "4555": 155, "4048": 10000, "6610": 2169, "4566": 1873, "11226": 99922, "254432": 381, "2025": 25529, "4585": 583, "8169": 524, "18414": 2499833, "5117": 825}, "buys": [], "shortages": [{"item_id": 254013, "last": 13600, "qty": 1, "usual": 21, "qty_ratio": 0.05, "days_supply": 0.0, "avg7": 8800}, {"item_id": 250065, "last": 625, "qty": 44, "usual": 678, "qty_ratio": 0.06, "days_supply": 0.0, "avg7": 845}, {"item_id": 12405, "last": 19305, "qty": 1, "usual": 13, "qty_ratio": 0.08, "days_supply": null, "avg7": 25500}, {"item_id": 251525, "last": 900, "qty": 53, "usual": 578, "qty_ratio": 0.09, "days_supply": 0.2, "avg7": 899}, {"item_id": 15053, "last": 100000, "qty": 1, "usual": 10, "qty_ratio": 0.1, "days_supply": null, "avg7": 129900}, {"item_id": 5785, "last": 500, "qty": 108, "usual": 1029, "qty_ratio": 0.1, "days_supply": 0.1, "avg7": 500}, {"item_id": 3852, "last": 14500, "qty": 1, "usual": 8, "qty_ratio": 0.11, "days_supply": null, "avg7": 13750}, {"item_id": 7283, "last": 2825, "qty": 3, "usual": 27, "qty_ratio": 0.11, "days_supply": null, "avg7": 5769}, {"item_id": 15764, "last": 409400, "qty": 1, "usual": 8, "qty_ratio": 0.12, "days_supply": null, "avg7": 491566}, {"item_id": 14107, "last": 55555, "qty": 4, "usual": 33, "qty_ratio": 0.12, "days_supply": 0.5, "avg7": 57099}], "gluts": [{"item_id": 252483, "last": 2847600, "qty": 23, "usual": 6, "qty_ratio": 3.68, "days_supply": 3.1, "avg7": 3409859}, {"item_id": 16252, "last": 3714998, "qty": 15, "usual": 7, "qty_ratio": 2.08, "days_supply": null, "avg7": 3304847}, {"item_id": 252484, "last": 1950020, "qty": 29, "usual": 9, "qty_ratio": 2.97, "days_supply": null, "avg7": 2579800}, {"item_id": 13493, "last": 1794674, "qty": 14, "usual": 5, "qty_ratio": 2.71, "days_supply": null, "avg7": 1350000}, {"item_id": 13519, "last": 1299997, "qty": 18, "usual": 5, "qty_ratio": 3.46, "days_supply": 1.2, "avg7": 1499900}, {"item_id": 252605, "last": 1756950, "qty": 14, "usual": 6, "qty_ratio": 2.19, "days_supply": null, "avg7": 2683333}, {"item_id": 13521, "last": 1060000, "qty": 33, "usual": 9, "qty_ratio": 3.59, "days_supply": 4.5, "avg7": 878800}, {"item_id": 22390, "last": 1200000, "qty": 12, "usual": 5, "qty_ratio": 2.4, "days_supply": null, "avg7": 1963333}, {"item_id": 15409, "last": 416931, "qty": 273, "usual": 42, "qty_ratio": 6.39, "days_supply": 18.4, "avg7": 479998, "floor": 496}, {"item_id": 13520, "last": 747857, "qty": 35, "usual": 11, "qty_ratio": 3.12, "days_supply": 4.7, "avg7": 692900}], "nextEvent": {"day": "2026-12-09", "title": "First raids unlock (verify)"}, "eventWindow": [], "outliers": [], "mostTraded": [{"item_id": 15407, "last": 225273, "qty": 277, "sold_per_day": 525.9, "sell_through": 0.25, "gold_per_day": 118476911}, {"item_id": 13468, "last": 93098, "qty": 172, "sold_per_day": 940.7, "sell_through": 0.7, "gold_per_day": 87581081}, {"item_id": 14342, "last": 660172, "qty": 107, "sold_per_day": 118.5, "sell_through": 0.26, "gold_per_day": 78242607}, {"item_id": 12363, "last": 137983, "qty": 225, "sold_per_day": 459.3, "sell_through": 0.36, "gold_per_day": 63369970}, {"item_id": 16203, "last": 33969, "qty": 519, "sold_per_day": 1614.8, "sell_through": 0.22, "gold_per_day": 54853644}, {"item_id": 7080, "last": 58722, "qty": 860, "sold_per_day": 577.8, "sell_through": 0.12, "gold_per_day": 33928266}, {"item_id": 252487, "last": 71966, "qty": 227, "sold_per_day": 451.9, "sell_through": 0.15, "gold_per_day": 32517970}, {"item_id": 12360, "last": 389993, "qty": 147, "sold_per_day": 74.1, "sell_through": 0.26, "gold_per_day": 28888370}, {"item_id": 12359, "last": 2160, "qty": 9242, "sold_per_day": 12896.3, "sell_through": 0.39, "gold_per_day": 27856000}, {"item_id": 11178, "last": 22498, "qty": 721, "sold_per_day": 1222.2, "sell_through": 0.09, "gold_per_day": 27497555}], "cut": 0.05, "sells": [{"item_id": 13493, "last": 1794674, "avg7": 1350000, "ratio": 1.3294, "qty": 14, "trend14": -0.2821, "volatility": 0.2884, "avg3": 1350000, "avg14": null, "z": null, "sold_per_day": null, "sell_through": null, "liquidity": "C", "list_at": 1669046, "p_list": 0.797}, {"item_id": 16252, "last": 3714998, "avg7": 3304847, "ratio": 1.1241, "qty": 15, "trend14": 0.532, "volatility": 0.1015, "avg3": 3304847, "avg14": null, "z": null, "sold_per_day": null, "sell_through": null, "liquidity": "C", "list_at": 3454948, "p_list": 0.797}, {"item_id": 252940, "last": 1209850, "avg7": 749899, "ratio": 1.6134, "qty": 12, "trend14": -0.1934, "volatility": 0.7182, "avg3": 609898, "avg14": null, "z": null, "sold_per_day": 14.8, "sell_through": null, "liquidity": "C", "list_at": 1125160, "p_list": 0.797}, {"item_id": 16242, "last": 1716665, "avg7": 1149100, "ratio": 1.4939, "qty": 9, "trend14": 0.7196, "volatility": 0.3582, "avg3": 1299900, "avg14": null, "z": null, "sold_per_day": null, "sell_through": null, "liquidity": "C", "list_at": 1596498, "p_list": 0.797}, {"item_id": 14342, "last": 660172, "avg7": 419799, "ratio": 1.5726, "qty": 107, "trend14": 0.3203, "volatility": 0.3654, "avg3": 419799, "avg14": null, "z": null, "sold_per_day": 118.5, "sell_through": 0.26, "liquidity": "C", "list_at": 613959, "p_list": 0.797}, {"item_id": 13521, "last": 1060000, "avg7": 878800, "ratio": 1.2062, "qty": 33, "trend14": -0.576, "volatility": 0.2882, "avg3": 699900, "avg14": null, "z": null, "sold_per_day": 7.4, "sell_through": 0.06, "liquidity": "C", "list_at": 985800, "p_list": 0.797}, {"item_id": 18414, "last": 2499833, "avg7": 1872550, "ratio": 1.335, "qty": 5, "trend14": 0.4243, "volatility": 0.1984, "avg3": 1990000, "avg14": null, "z": null, "sold_per_day": null, "sell_through": null, "liquidity": "C", "list_at": 2324844, "p_list": 0.797}, {"item_id": 13486, "last": 1483333, "avg7": 1269932, "ratio": 1.168, "qty": 13, "trend14": -0.0144, "volatility": 0.4803, "avg3": 930000, "avg14": null, "z": null, "sold_per_day": null, "sell_through": null, "liquidity": "C", "list_at": 1379499, "p_list": 0.797}, {"item_id": 14155, "last": 729116, "avg7": 598232, "ratio": 1.2188, "qty": 37, "trend14": 0.2154, "volatility": 0.1056, "avg3": 659450, "avg14": null, "z": null, "sold_per_day": null, "sell_through": 0.0, "liquidity": "C", "list_at": 678077, "p_list": 0.797}, {"item_id": 16224, "last": 404848, "avg7": 200000, "ratio": 2.0242, "qty": 11, "trend14": 1.0242, "volatility": 0.1637, "avg3": 200000, "avg14": null, "z": null, "sold_per_day": null, "sell_through": null, "liquidity": "C", "list_at": 376508, "p_list": 0.797}], "cpi": {"status": "forming", "starts": "2026-11-12", "qualifying": 0, "needed": 20}, "farms": [{"item_id": 10620, "last": 1987, "avg7": 2031, "ratio": 0.9783, "qty": 7029, "trend14": -0.7792, "volatility": 0.4403, "avg3": 2283, "avg14": null, "z": null, "liquidity": "C", "what": "Rich Thorium veins", "zone": 490, "zoneName": "Un'Goro Crater", "perHour": 45, "gph": 84944, "basis": "estimate", "measuredHours": null}, {"item_id": 15417, "last": 7565, "avg7": 6790, "ratio": 1.1141, "qty": 1485, "trend14": -0.9012, "volatility": 0.5233, "avg3": 6500, "avg14": null, "z": null, "liquidity": "C", "what": "Skinning devilsaurs (contested)", "zone": 490, "zoneName": "Un'Goro Crater", "perHour": 10, "gph": 71867, "basis": "estimate", "measuredHours": null}, {"item_id": 7068, "last": 4955, "avg7": 3107, "ratio": 1.5948, "qty": 436, "trend14": -0.2604, "volatility": 0.5214, "avg3": 4039, "avg14": null, "z": null, "liquidity": "C", "what": "Fire elementals", "zone": 46, "zoneName": "Burning Steppes", "perHour": 15, "gph": 70608, "basis": "estimate", "measuredHours": null}, {"item_id": 14047, "last": 499, "avg7": 584, "ratio": 0.8545, "qty": 13941, "trend14": -0.8337, "volatility": 0.3057, "avg3": 568, "avg14": null, "z": null, "liquidity": "C", "what": "Humanoids", "zone": 139, "zoneName": "Eastern Plaguelands", "perHour": 140, "gph": 66367, "basis": "estimate", "measuredHours": null}, {"item_id": 13466, "last": 1834, "avg7": 2199, "ratio": 0.834, "qty": 4417, "trend14": -0.8641, "volatility": 0.2986, "avg3": 2126, "avg14": null, "z": null, "liquidity": "C", "what": "Herb route, with a lotus chance", "zone": 139, "zoneName": "Eastern Plaguelands", "perHour": 24, "gph": 41815, "basis": "estimate", "measuredHours": null}, {"item_id": 12808, "last": 2406, "avg7": 3359, "ratio": 0.7163, "qty": 1303, "trend14": -0.7594, "volatility": 1.0802, "avg3": 2899, "avg14": null, "z": null, "liquidity": "C", "what": "Ghosts at Darrowshire", "zone": 139, "zoneName": "Eastern Plaguelands", "perHour": 8, "gph": 18285, "basis": "estimate", "measuredHours": null}], "farmZones": [], "farmMin": {"min_hours": 2.0, "min_opens": 30, "include_friends": false}, "charts": [{"item_id": 15409, "last": 416931, "avg7": 479998, "ratio": 0.8686, "qty": 273, "trend14": -0.3045, "volatility": 0.3657, "avg3": 588028, "avg14": null, "z": null, "liquidity": "C", "series": [null, null, 479998, 603395, 588028, null, null, null, null, null, null, null, 439969, 416931]}, {"item_id": 14342, "last": 660172, "avg7": 419799, "ratio": 1.5726, "qty": 107, "trend14": 0.3203, "volatility": 0.3654, "avg3": 419799, "avg14": null, "z": null, "liquidity": "C", "series": [null, null, 444696, 400000, 419799, null, null, null, null, null, null, null, 653215, 660172]}, {"item_id": 252483, "last": 2847600, "avg7": 3409859, "ratio": 0.8351, "qty": 23, "trend14": -0.2112, "volatility": 0.0652, "avg3": 3209823, "avg14": null, "z": null, "liquidity": "C", "series": [null, null, 3609932, 3609896, 3209823, null, null, null, null, null, null, null, 2759599, 2847600]}, {"item_id": 15407, "last": 225273, "avg7": 278459, "ratio": 0.809, "qty": 277, "trend14": -0.3564, "volatility": 0.2089, "avg3": 316290, "avg14": null, "z": null, "liquidity": "C", "series": [null, null, 278459, 338991, 316290, null, null, null, null, null, null, null, 234769, 225273]}, {"item_id": 12360, "last": 389993, "avg7": 466655, "ratio": 0.8357, "qty": 147, "trend14": -0.5568, "volatility": 0.3616, "avg3": 439899, "avg14": null, "z": null, "liquidity": "C", "series": [null, null, 466655, 477900, 439899, null, null, null, null, null, null, null, 404646, 389993]}, {"item_id": 252484, "last": 1950020, "avg7": 2579800, "ratio": 0.7559, "qty": 29, "trend14": -0.4427, "volatility": 0.0591, "avg3": 2280000, "avg14": null, "z": null, "liquidity": "C", "series": [null, null, 2879600, null, 2280000, null, null, null, null, null, null, null, 2049997, 1950020]}], "markets": [{"item_id": 15409, "last": 416931, "avg7": 479998, "ratio": 0.8686, "qty": 273}, {"item_id": 14342, "last": 660172, "avg7": 419799, "ratio": 1.5726, "qty": 107}, {"item_id": 252483, "last": 2847600, "avg7": 3409859, "ratio": 0.8351, "qty": 23}, {"item_id": 15407, "last": 225273, "avg7": 278459, "ratio": 0.809, "qty": 277}, {"item_id": 12360, "last": 389993, "avg7": 466655, "ratio": 0.8357, "qty": 147}, {"item_id": 252484, "last": 1950020, "avg7": 2579800, "ratio": 0.7559, "qty": 29}, {"item_id": 16252, "last": 3714998, "avg7": 3304847, "ratio": 1.1241, "qty": 15}, {"item_id": 22384, "last": 8689999, "qty": 6}, {"item_id": 7080, "last": 58722, "avg7": 44276, "ratio": 1.3263, "qty": 860}, {"item_id": 16006, "last": 431239, "avg7": 525999, "ratio": 0.8198, "qty": 93}], "movers": [{"item_id": 22390, "last": 1200000, "qty": 12, "prev": 450000, "prev_qty": 8, "change": 1.6667}, {"item_id": 16242, "last": 1716665, "qty": 9, "prev": 912500, "prev_qty": 6, "change": 0.8813}, {"item_id": 13521, "last": 1060000, "qty": 33, "prev": 699900, "prev_qty": 17, "change": 0.5145}, {"item_id": 13519, "last": 1299997, "qty": 18, "prev": 900000, "prev_qty": 10, "change": 0.4444}, {"item_id": 13486, "last": 1483333, "qty": 13, "prev": 930000, "prev_qty": 5, "change": 0.595}, {"item_id": 16215, "last": 13946, "qty": 43, "prev": 501532, "prev_qty": 23, "change": -0.9722}, {"item_id": 13493, "last": 1794674, "qty": 14, "prev": 2407399, "prev_qty": 6, "change": -0.2545}, {"item_id": 11226, "last": 99922, "qty": 25, "prev": 398598, "prev_qty": 34, "change": -0.7493}, {"item_id": 273121, "last": 829999, "qty": 10, "prev": 1289765, "prev_qty": 10, "change": -0.3565}, {"item_id": 16254, "last": 499999, "qty": 13, "prev": 849999, "prev_qty": 9, "change": -0.4118}], "prevDay": "2026-11-28", "flipsVendor": [], "flipsPost": [{"item_id": 16042, "last": 17538, "qty": 12, "vendor": 10800, "profit": 5861, "resale": 17538}, {"item_id": 2025, "last": 25529, "qty": 3, "vendor": 5304, "profit": 5085, "resale": 10936}], "craftedFlips": [{"item_id": 5963, "recipe": "Barbaric Leggings", "profession": "Leatherworking", "made": 1, "vendor_sell": 3151, "value": 3151, "ingredients": [{"item_id": 4234, "amount": 10, "vendor": false, "units": 1690, "avg_price": 220, "max_price": 224}, {"item_id": 1206, "amount": 1, "vendor": false, "units": 169, "avg_price": 680, "max_price": 700}, {"item_id": 2321, "amount": 2, "vendor": true, "units": 338, "avg_price": 90, "max_price": 90}], "reagents": [[4234, 10], [1206, 1], [2321, 2]], "vendor_supplies": 180, "crafts": 169, "cost": 3068, "profit_per_craft": 82, "total": 13901, "roi": 0.027, "color": "grey", "manual": false}, {"item_id": 4238, "recipe": "Linen Bag", "profession": "Tailoring", "made": 1, "vendor_sell": 200, "value": 200, "ingredients": [{"item_id": 2996, "amount": 3, "vendor": false, "units": 822, "avg_price": 51, "max_price": 54}, {"item_id": 2320, "amount": 3, "vendor": true, "units": 822, "avg_price": 9, "max_price": 9}], "reagents": [[2996, 3], [2320, 3]], "vendor_supplies": 27, "crafts": 274, "cost": 182, "profit_per_craft": 17, "total": 4865, "roi": 0.097, "color": "grey", "manual": false}, {"item_id": 7282, "recipe": "Light Leather Pants", "profession": "Leatherworking", "made": 1, "vendor_sell": 599, "value": 599, "ingredients": [{"item_id": 2318, "amount": 10, "vendor": false, "units": 1000, "avg_price": 34, "max_price": 37}, {"item_id": 4231, "amount": 1, "vendor": false, "units": 100, "avg_price": 122, "max_price": 123}, {"item_id": 2321, "amount": 1, "vendor": true, "units": 100, "avg_price": 90, "max_price": 90}], "reagents": [[2318, 10], [4231, 1], [2321, 1]], "vendor_supplies": 90, "crafts": 100, "cost": 553, "profit_per_craft": 45, "total": 4567, "roi": 0.083, "color": "grey", "manual": false}], "craftedAh": [{"item_id": 18662, "recipe": "Heavy Leather Ball", "made": 1, "resale": 710, "cost": 542, "ah_cost": 452, "vendor_supplies": 90, "deposit": 1, "profit_per_craft": 131, "crafts": 44, "total": 5768, "roi": 0.242, "sold_per_day": 177.78, "evidence": "here", "reagents": [[4234, 2], [2321, 1]], "manual": false}], "editorial": {"key_points": ["Yesterday's formula spikes reversed: Enchant Boots - Greater Stamina 1.39g (50.15g on 28 Nov, now 43 listed), Enchant Gloves - Riding Skill 9.99g (39.86g).", "High-end alchemy recipes climbed with more listings: Flask of Supreme Power 106g (69.99g), Flask of the Titans 130g (90g), Transmute Undeath to Water 148.33g (93g); Plans: Persuader 120g (45g).", "Cooldown stock keeps building: Refined Deeprock Salt 273 listed (usual 42) at 41.69g, Arcanite Bar 147 at 39.00g, 13-16% under their 7-day averages.", "Mooncloth held at 66.02g with 107 listed, 57% above its 7-day average of 41.98g.", "Cured Rugged Hide 22.53g, 19% under its 7-day average with 277 listed; the most-traded item by gold, about 526 sold a day.", "Market index flat (0% vs 7 days). One vendor flip: Schematic: Thorium Widget costs 1.08g at the vendor and lists at 1.75g (12 listed)."], "notes": {"16215": "Back to 1.39g from 50.15g a day earlier; listings almost doubled to 43", "11226": "9.99g from 39.86g yesterday; yesterday's jump did not hold", "13521": "106g from 69.99g, but listings up to 33 from 17; sells about 7 a day", "13519": "130g from 90g; 18 listed vs 5 usual", "13486": "148.33g from 93g; 13 listed vs 5 the day before", "22390": "120g from 45g; 12 listed", "16242": "171.67g from 91.25g; 9 listed", "15409": "273 listed vs 42 usual; 41.69g, 13% under its 7-day average", "12360": "147 listed, 39.00g, 16% under its 7-day average", "14342": "107 listed, price steady at 66.02g, 57% over its 7-day average", "15407": "22.53g, 19% under its 7-day average; about 526 sold a day", "7080": "5.87g, 33% over its 4.43g average; 860 listed", "15416": "0.97g, 36% under its 7-day average; 3,254 listed", "16042": "Vendor sells it for 1.08g, AH lowest 1.75g; 12 listed"}, "farm_notes": {}, "farm_ideas": [{"item_id": 7068, "where": "Fire elementals, Burning Steppes", "why": "0.50g, 60% over its 7-day average of 0.31g; 436 listed"}], "watch": [{"item_id": 13521, "why": "Price and listings rose together; confirm buyers follow before the 9 Dec raids (date to verify)"}, {"item_id": 15409, "why": "Stock six times the usual level; watch whether the price gives way"}, {"item_id": 14342, "why": "Holding a 57% premium despite heavy stock"}], "headline": "Boots formula spike melts away as flask recipes heat up", "article": ["Yesterday's caution was justified. Formula: Enchant Boots - Greater Stamina, flagged at 50g on 28 Nov, is back at 1.39g, with listings up to 43 from 23. Formula: Enchant Gloves - Riding Skill also gave back its gain, at 9.99g from 40g. Both jumps were most likely a few high asks on a thin book.", "The strength has moved to high-end alchemy. Recipe: Flask of Supreme Power rose to 106g from 70g, Flask of the Titans to 130g from 90g and Transmute Undeath to Water to 148g from 93g. Listings rose, Supreme Power to 33 from 17, which suggests sellers testing higher asks more than buyers bidding up; it sells about 7 a day. Cooldown stock keeps building: Refined Deeprock Salt has 273 listed against a usual 42, at 42g, and Arcanite Bar 147 at 39g, both under their 7-day averages.", "With 11 days of scans and a flat market index, these are one-day readings, not trends. Watch whether flask recipe buyers follow before the first raids on 9 Dec (date unverified), whether salt gives way, and whether Mooncloth holds 66g, 57% above its 7-day average, with 107 listed."], "by": "senior_analyst"}, "news": [{"title": "WoW: Forever Hotfixes - November 25, 2026", "link": "https://eu.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-november-25-2026/639885/15", "feed": "Blizzard blue posts (EU)", "published": "2026-11-25T23:26+00:00", "impact": "medium", "direction": "mixed", "items": ["Formula: Enchant Weapon - Revelation", "Boiled Clams", "Clam Chowder"], "why": "Nov 25 hotfixes: Rogue poisons temporarily BoP, Revelation enchant nerfed, Alterac Valley reworked.", "topic": null, "latest": "2026-11-25T23:26+00:00", "also": [{"feed": "Blizzard blue posts (US)", "link": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-november-25-2026/2403040/16", "published": "2026-11-25T23:25+00:00", "title": null}, {"feed": "Blizzard WoW news", "link": "https://worldofwarcraft.blizzard.com/news/24315281/wow-forever-hotfixes-november-25-2026", "published": "2026-11-25T22:05+00:00", "title": null}]}, {"title": "Fixes for Legacy Points, Classes, and Quests - WoW: Forever Hotfixes for November 25th", "link": "https://www.wowhead.com/news=384000/fixes-for-legacy-points-classes-and-quests-wow-forever-hotfixes-for-november", "feed": "Wowhead news", "published": "2026-11-25T23:24+00:00", "impact": "medium", "direction": "mixed", "items": ["Formula: Enchant Weapon - Revelation"], "why": "Nov 25 hotfixes: Rogue poisons temporarily BoP, Revelation enchant nerfed, Searing Gorge quest spawns fixed.", "topic": null, "latest": "2026-11-25T23:24+00:00", "also": [{"feed": "Wowhead Classic news", "link": "https://www.wowhead.com/classic/news=384000/fixes-for-legacy-points-classes-and-quests-wow-forever-hotfixes-for-november", "published": "2026-11-25T23:24+00:00", "title": null}]}, {"title": "Take Advantage of Profession Cooldowns for Goldmaking in WoW: Forever", "link": "https://www.wowhead.com/news=383979/take-advantage-of-profession-cooldowns-for-goldmaking-in-wow-forever", "feed": "Wowhead news", "published": "2026-11-25T22:27+00:00", "impact": "medium", "direction": "down", "items": ["Arcanite Bar", "Mooncloth", "Salt Shaker"], "why": "Guide promotes cooldown crafts (Arcanite, Legionite, Mooncloth, Salt Shaker); more crafters likely push prices down.", "topic": null, "latest": "2026-11-25T22:27+00:00", "also": [{"feed": "Wowhead Classic news", "link": "https://www.wowhead.com/classic/news=383979/take-advantage-of-profession-cooldowns-for-goldmaking-in-wow-forever", "published": "2026-11-25T22:27+00:00", "title": null}]}, {"title": "Revelation Enchant Nerfed in WoW: Forever", "link": "https://www.wowhead.com/news=383986/revelation-enchant-nerfed-in-wow-forever", "feed": "Wowhead news", "published": "2026-11-25T16:08+00:00", "impact": "medium", "direction": "down", "items": ["Formula: Enchant Weapon - Revelation"], "why": "Revelation enchant nerfed for channeled AoE; demand for the enchant likely falls.", "topic": null, "latest": "2026-11-25T16:08+00:00", "also": [{"feed": "Wowhead Classic news", "link": "https://www.wowhead.com/classic/news=383986/revelation-enchant-nerfed-in-wow-forever", "published": "2026-11-25T16:08+00:00", "title": null}]}, {"title": "All Tier 3 Blueprint Sources for Crafting in WoW: Forever", "link": "https://www.wowhead.com/news=383961/all-tier-3-blueprint-sources-for-crafting-in-wow-forever", "feed": "Wowhead news", "published": "2026-11-24T15:00+00:00", "impact": "medium", "direction": "up", "items": [], "why": "Tier 3 work-station blueprints and their sources listed; their mats likely see more demand.", "topic": null, "latest": "2026-11-24T15:00+00:00", "also": [{"feed": "Wowhead Classic news", "link": "https://www.wowhead.com/classic/news=383961/all-tier-3-blueprint-sources-for-crafting-in-wow-forever", "published": "2026-11-24T15:00+00:00", "title": null}]}, {"title": "Blizzard Announces Lockbox Change is Temporary in WoW: Forever - Peeking Inside Lockboxes Will Return", "link": "https://www.wowhead.com/news=383963/blizzard-announces-lockbox-change-is-temporary-and-peeking-inside-lockboxes-will", "feed": "Wowhead news", "published": "2026-11-23T16:33+00:00", "impact": "medium", "direction": "up", "items": ["Mithril Lockbox"], "why": "Lockbox peeking disabled after reroll exploit; recipe drops from lockboxes likely scarcer until the fix lands.", "topic": null, "latest": "2026-11-23T16:33+00:00", "also": [{"feed": "Wowhead Classic news", "link": "https://www.wowhead.com/classic/news=383963/blizzard-announces-lockbox-change-is-temporary-and-peeking-inside-lockboxes-will", "published": "2026-11-23T16:33+00:00", "title": null}, {"feed": "Blizzard blue posts (EU)", "link": "https://eu.forums.blizzard.com/en/wow/t/another-exploit/645296/2", "published": "2026-11-23T16:26+00:00", "title": "Another exploit"}, {"feed": "Blizzard blue posts (US)", "link": "https://us.forums.blizzard.com/en/wow/t/lockbox-exploit-and-economy-hold-heuristic/2426335/4", "published": "2026-11-23T16:26+00:00", "title": "Lockbox exploit and economy hold heuristic"}, {"feed": "Wowhead news", "link": "https://www.wowhead.com/news=383956/players-can-no-longer-peek-inside-lockboxes-due-to-reroll-exploit", "published": "2026-11-22T21:00+00:00", "title": "Players Can No Longer Peek Inside Lockboxes in WoW: Forever to Fix New Exploit"}, {"feed": "Wowhead Classic news", "link": "https://www.wowhead.com/classic/news=383956/players-can-no-longer-peek-inside-lockboxes-due-to-reroll-exploit", "published": "2026-11-22T21:00+00:00", "title": "Players Can No Longer Peek Inside Lockboxes in WoW: Forever to Fix New Exploit"}]}, {"title": "Dire Maul Tribute Chest Rewards Reduced When Resetting Bosses in WoW: Forever", "link": "https://www.wowhead.com/news=383989/dire-maul-tribute-chest-rewards-reduced-when-resetting-bosses-in-wow-forever", "feed": "Wowhead news", "published": "2026-11-28T15:43+00:00", "impact": "low", "direction": "up", "items": [], "why": "Tribute chest gives less loot when bosses are reset (unconfirmed); fewer DM drops likely reach the AH.", "topic": null, "latest": "2026-11-28T15:43+00:00", "also": [{"feed": "Wowhead Classic news", "link": "https://www.wowhead.com/classic/news=383989/dire-maul-tribute-chest-rewards-reduced-when-resetting-bosses-in-wow-forever", "published": "2026-11-28T15:43+00:00", "title": null}]}, {"title": "Alterac Valley Reputation Increased Again in WoW: Forever", "link": "https://www.wowhead.com/news=383999/alterac-valley-reputation-increased-again-in-wow-forever", "feed": "Wowhead news", "published": "2026-11-25T23:11+00:00", "impact": "low", "direction": "unclear", "items": [], "why": "Alterac Valley reworked toward objectives with more reputation per match; little direct AH effect.", "topic": null, "latest": "2026-11-25T23:11+00:00", "also": [{"feed": "Wowhead Classic news", "link": "https://www.wowhead.com/classic/news=383999/alterac-valley-reputation-increased-again-in-wow-forever", "published": "2026-11-25T23:11+00:00", "title": null}, {"feed": "Blizzard blue posts (US)", "link": "https://us.forums.blizzard.com/en/wow/t/alterac-valley-adjustments-november-25/2429074/567", "published": "2026-11-25T23:04+00:00", "title": "Alterac Valley Adjustments - November 25"}, {"feed": "Wowhead news", "link": "https://www.wowhead.com/news=383997/alterac-valley-zerg-strat-nerfed-in-wow-forever", "published": "2026-11-25T19:44+00:00", "title": "Alterac Valley Zerg Strat Nerfed in WoW: Forever"}, {"feed": "Wowhead Classic news", "link": "https://www.wowhead.com/classic/news=383997/alterac-valley-zerg-strat-nerfed-in-wow-forever", "published": "2026-11-25T19:44+00:00", "title": "Alterac Valley Zerg Strat Nerfed in WoW: Forever"}, {"feed": "Blizzard blue posts (EU)", "link": "https://eu.forums.blizzard.com/en/wow/t/alterac-valley-adjustments-25-november/645966/1", "published": "2026-11-25T19:43+00:00", "title": "Alterac Valley Adjustments - 25 November"}]}, {"title": "Class and Profession Bug Fixes - WoW: Forever Hotfixes for November 23, 2026", "link": "https://www.wowhead.com/news=383972/class-and-profession-bug-fixes-wow-forever-hotfixes-for-november-23-2026", "feed": "Wowhead news", "published": "2026-11-24T02:10+00:00", "impact": "low", "direction": "up", "items": ["Boiled Clams", "Clam Chowder"], "why": "Nov 23: clam foods now give Well Fed, likely more demand for clam meat; Uldaman boss loot back.", "topic": null, "latest": "2026-11-24T02:10+00:00", "also": [{"feed": "Wowhead Classic news", "link": "https://www.wowhead.com/classic/news=383972/class-and-profession-bug-fixes-wow-forever-hotfixes-for-november-23-2026", "published": "2026-11-24T02:10+00:00", "title": null}]}, {"title": "Uldaman Boss Drops Loot Again But Item Vendor Price Nerfed", "link": "https://www.wowhead.com/news=383968/uldaman-boss-drops-loot-again-but-item-vendor-price-nerfed", "feed": "Wowhead news", "published": "2026-11-23T21:20+00:00", "impact": "low", "direction": "unclear", "items": ["Rock Sentinel Slicer", "Dark Golem Breastplate", "White Obsidian Wand", "Axe of Lingering Dread"], "why": "Obsidian Sentinel loot back but vendor prices halved; vendor floor for these drops lower.", "topic": null, "latest": "2026-11-23T21:20+00:00", "also": [{"feed": "Wowhead Classic news", "link": "https://www.wowhead.com/classic/news=383968/uldaman-boss-drops-loot-again-but-item-vendor-price-nerfed", "published": "2026-11-23T21:20+00:00", "title": null}]}, {"title": "World Buffs Now Persist Through Loading Screen & Nerf to Dire Maul Tribute Buff - World Buff Hotfixes in WoW: Forever", "link": "https://www.wowhead.com/news=383967/world-buffs-now-persist-through-loading-screen-and-nerf-to-dire-maul-tribute", "feed": "Wowhead news", "published": "2026-11-23T19:39+00:00", "impact": "low", "direction": "unclear", "items": [], "why": "World buffs persist through loading screens; Fengus' Ferocity halved. Small effect on dungeon farming.", "topic": null, "latest": "2026-11-23T19:39+00:00", "also": [{"feed": "Wowhead Classic news", "link": "https://www.wowhead.com/classic/news=383967/world-buffs-now-persist-through-loading-screen-and-nerf-to-dire-maul-tribute", "published": "2026-11-23T19:39+00:00", "title": null}]}, {"title": "Blizzard Working on a Fix for Paladin and Warlocks Not Unlocking Epic Riding", "link": "https://www.wowhead.com/news=383965/blizzard-working-on-a-fix-for-paladin-and-warlocks-not-getting-epic-riding", "feed": "Wowhead news", "published": "2026-11-23T19:05+00:00", "impact": "low", "direction": "up", "items": [], "why": "Paladin/Warlock epic riding bug being fixed; mount gold spending likely resumes, minor.", "topic": null, "latest": "2026-11-23T19:05+00:00", "also": [{"feed": "Blizzard blue posts (EU)", "link": "https://eu.forums.blizzard.com/en/wow/t/epic-mount-bug-riding-skill/642667/11", "published": "2026-11-23T18:56+00:00", "title": "Epic Mount - Bug Riding Skill"}, {"feed": "Blizzard blue posts (US)", "link": "https://us.forums.blizzard.com/en/wow/t/epic-mount-riding-skill/2424420/2", "published": "2026-11-23T18:55+00:00", "title": "Epic Mount Riding Skill"}]}], "public": true};
+
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const item = id => R.items[id] || {name:`Item #${id}`, quality:1};
+function money(c){
+  if(c==null) return "–";
+  c=Math.round(c); const g=Math.floor(c/10000), s=Math.floor(c%10000/100), k=c%100; let h="";
+  if(g) h+=`${g.toLocaleString("en-US")}<i class="g"></i>`;
+  if(s||g) h+=`${s}<i class="s"></i>`;
+  if(!g) h+=`${k}<i class="c"></i>`;
+  return `<span class="m">${h}</span>`;
+}
+const qcls = q => q>=4?"q4":q==3?"q3":q==2?"q2":"q0";
+function link(id, withCat=true){
+  const it=item(id);
+  const ico = it.icon ? `<img class="ico" src="${esc(it.icon)}" alt="" loading="lazy" onerror="this.remove()">` : "";
+  return `${ico}<a class="item ${qcls(it.quality)}" href="${R.wowheadBase}/item=${id}" target="_blank" rel="noopener">${esc(it.name)}</a>`+
+         (withCat && it.category ? `<span class="cat">${esc(it.category)}</span>` : "") +
+         (withCat && (R.stats[id]||{}).liquidity==="C" ? `<span class="cat thin">thin market</span>` : "");
+}
+const pct = r => `${r>=1?"+":"−"}${Math.abs(Math.round((r-1)*100))} %`;
+const note = id => esc((R.editorial.notes||{})[id] || "");
+const nice = d => new Date(d+"T12:00:00").toLocaleDateString("en-GB",{day:"numeric",month:"long",year:"numeric"});
+const short = d => new Date(d+"T12:00:00").toLocaleDateString("en-GB",{day:"numeric",month:"short"});
+const S = R.signals;
+const perday = v => v==null ? "–" : v>=10 ? Math.round(v).toLocaleString("en-US") : v.toFixed(1);
+
+/* header */
+$("realm").textContent = R.faction && !R.realm.toLowerCase().includes(R.faction.toLowerCase()) ? `${R.realm} · ${R.faction}` : R.realm;
+$("subtitle").textContent = `Dispatch to the Warchief, compiled on ${nice(R.generated.slice(0,10))}`;
+$("scanmeta").textContent = `Scanned the ${nice(R.scanDate)} · ${R.source}`;
+if(R.demo) $("seal").innerHTML = "DEMO<br>DATA"; else $("seal").hidden = true;
+const ed = R.editorial;
+$("pulse").innerHTML = [
+  [R.listings!=null ? R.listings.toLocaleString("en-US") : "–", R.source.startsWith("Auctionator") ? "auctions counted" : "auctions read"],
+  [(R.uniqueItems||0).toLocaleString("en-US"),"distinct wares"],
+  [R.index==null ? "–" : `${R.index>0?"+":""}${R.index.toFixed(1)} %`,"market index vs 7 days"],
+  [`${R.buys.length} · ${R.sells.length}`,"buy · sell signals"],
+  [R.cpi && R.cpi.value!=null ? `${R.cpi.value.toFixed(1)}${R.cpi.change_7d!=null?` <small>(${R.cpi.change_7d>0?"+":""}${R.cpi.change_7d.toFixed(1)} % 7d)</small>`:""}` : "–","Orgrimmar CPI"]
+].map(([v,l])=>`<div><b>${v}</b><span>${l}</span></div>`).join("");
+
+$("headline").textContent = ed.headline || "";
+$("summary").innerHTML = (Array.isArray(ed.article) && ed.article.length ? ed.article : [ed.summary || ""])
+  .map(p => `<p>${esc(p)}</p>`).join("");
+$("byline").textContent = ed.by==="senior_analyst" ? "By our senior market analyst (Claude), from the day’s figures"
+  : ed.by==="journalist" ? "By our markets correspondent (Claude), from the analyst’s figures"
+  : ed.by==="claude" ? "Written by the analyst (Claude) from today’s figures" : "Rule-based summary · no analyst key set";
+
+/* news */
+const NEWS = R.news || [];
+if(NEWS.length){
+  const rated = NEWS.some(n=>n.impact);
+  $("newslede").textContent = rated
+    ? "Game news and blue posts from the last week that can move prices here, rated by the analyst."
+    : "Game news and blue posts from the last week that match the market keywords. Set an analyst key to have them rated.";
+  const byName = Object.fromEntries(Object.entries(R.items).map(([id,it])=>[String(it.name).toLowerCase(), id]));
+  const arrow = {up:"Prices likely up", down:"Prices likely down", mixed:"Mixed effect", unclear:""};
+  $("news").innerHTML = NEWS.map(n=>{
+    const imp = n.impact || "unrated";
+    const aff = (n.items||[]).map(nm=>{
+      const id = byName[String(nm).toLowerCase()];
+      const href = id ? `${R.wowheadBase}/item=${id}` : `${R.wowheadBase}/search?q=${encodeURIComponent(nm)}`;
+      return `<a href="${href}" target="_blank" rel="noopener">${esc(nm)}</a>`;
+    }).join(", ");
+    const dir = arrow[n.direction] || "";
+    return `<li><span class="imp ${imp}">${imp[0].toUpperCase()+imp.slice(1)}</span><div>
+      <a class="t" href="${esc(n.link)}" target="_blank" rel="noopener">${esc(n.title)}</a>
+      <span class="src"> · ${esc(n.feed)}, ${short(n.published.slice(0,10))}</span>
+      ${n.why?`<span class="why">${esc(n.why)}</span>`:""}
+      ${aff||dir?`<span class="aff">${dir}${dir&&aff?": ":""}${aff}</span>`:""}
+      ${(n.also||[]).length?`<span class="also">${"Also"}: ${n.also.map(x=>`<a href="${esc(x.link)}" target="_blank" rel="noopener">${esc(x.feed)}${x.title?`: “${esc(x.title)}”`:""}</a>`).join(" · ")}</span>`:""}
+    </div></li>`;
+  }).join("");
+} else $("newswrap").hidden = true;
+
+/* ledgers */
+$("buylede").textContent = `At least ${Math.round((1-S.buy_below_ratio)*100)} % below their 7-day average, with at least ${S.min_listed} listed, and resale worth at least ${S.margin_of_safety}× the price. Ranked by expected profit: resale at the average after the ${Math.round(R.cut*100)} % auction cut, minus the price and the deposits for the expected number of listings (fewer when the chance of selling is high). The chance of selling is measured per item once enough scans exist; until then a cautious ${Math.round(S.default_sell_chance*100)} % (marked *). Buy no more than the suggested quantity, about one day of estimated sales.`;
+$("selllede").textContent = `Trading at least ${Math.round((S.sell_above_ratio-1)*100)} % above their 7-day average. Post now while the price holds.`;
+function ledger(tableId, rows, kind){
+  if(!rows.length){
+    $(tableId).outerHTML = R.scanDays < 4
+      ? `<p class="callout quiet empty">${kind==="buy"?"Buy":"Sell"} signals need about four days of scans to compare against. This ledger has ${R.scanDays}.</p>`
+      : `<p class="callout quiet empty">No ${kind} signals today.</p>`;
+    return;
+  }
+  $(tableId).innerHTML =
+    `<thead><tr><th>Ware</th><th>Now</th><th>3-day avg</th><th>7-day avg</th><th>14-day avg</th><th>${kind==="buy"?"Below":"Above"} avg</th><th>Listed</th><th>Sells/day</th>${kind==="sell"?"<th>List at</th>":""}<th>Note</th></tr></thead><tbody>`+
+    rows.map(r=>`<tr><td>${link(r.item_id)}</td><td>${money(r.last)}</td><td>${money(r.avg3)}</td><td>${money(r.avg7)}</td><td>${money(r.avg14)}</td><td><span class="sig ${kind}">${pct(r.ratio)}</span></td><td>${(r.qty||0).toLocaleString("en-US")}</td><td>${perday(r.sold_per_day)}</td>${kind==="sell"?`<td>${money(r.list_at)}</td>`:""}<td class="note">${note(r.item_id)}</td></tr>`).join("")+`</tbody>`;
+}
+if(!R.buys.length){
+  $("buy").outerHTML = R.scanDays < 4
+    ? `<p class="callout quiet empty">Buy signals need about four days of scans to compare against. This ledger has ${R.scanDays}.</p>`
+    : `<p class="callout quiet empty">No buy ideas with a positive expected profit today.</p>`;
+} else {
+  $("buy").innerHTML = `<thead><tr><th>Ware</th><th>Now</th><th>7-day avg</th><th>Below avg</th><th>Chance to sell</th><th>Sells/day</th><th>Profit each</th><th>Buy up to</th><th>Note</th></tr></thead><tbody>`+
+    R.buys.map(r=>`<tr><td>${link(r.item_id)}</td><td>${money(r.last)}</td><td>${money(r.avg7)}</td><td><span class="sig buy">${pct(r.ratio)}</span></td><td>${Math.round(r.p_sell*100)} %${r.p_measured?"":"*"}</td><td>${perday(r.sold_per_day)}</td><td><b>${money(r.ev)}</b></td><td>${r.max_qty ?? (r.units+"*")}</td><td class="note">${note(r.item_id)}</td></tr>`).join("")+`</tbody>`;
+}
+
+/* supply lines */
+const SH = R.shortages||[], GL = R.gluts||[];
+if(SH.length || GL.length){
+  const ev = R.nextEvent ? ` Coming up: ${esc(R.nextEvent.title)} on ${nice(R.nextEvent.day)}.` : "";
+  $("supplylede").textContent = `Stock compared with its usual level over the last week. Running short: under ${Math.round(S.shortage_ratio*100)} % of usual and under ${S.shortage_days} day of supply (where sales are measured). Piling up: over ${S.glut_ratio}× usual, so the price is likely under pressure.` + ev;
+  const tbl = (id, rows) => {
+    if(!rows.length){ $(id+"wrap").hidden = true; return; }
+    $(id).innerHTML = `<thead><tr><th>Ware</th><th>Price</th><th>Listed now</th><th>Usually</th><th>vs usual</th><th>Days of supply</th></tr></thead><tbody>`+
+      rows.map(r=>`<tr><td>${link(r.item_id)}${craftFloor(r)}</td><td>${money(r.last)}</td><td>${(r.qty||0).toLocaleString("en-US")}</td><td>${r.usual.toLocaleString("en-US")}</td><td><span class="sig ${r.qty_ratio<1?"sell":"buy"}">${Math.round(r.qty_ratio*100)} %</span></td><td>${r.days_supply ?? "–"}</td></tr>`).join("")+`</tbody>`;
+  };
+  tbl("short", SH); tbl("glut", GL);
+} else $("supplywrap").hidden = true;
+ledger("sell", R.sells, "sell");
+
+/* event weeks (research 2.6): signals stay, but marked less reliable */
+const EW = R.eventWindow || [];
+document.querySelectorAll(".eventwarn").forEach(el=>{
+  if(!EW.length) return;
+  el.hidden = false;
+  el.textContent = `Event week: ${EW.map(e=>`${e.title} (${nice(e.day)})`).join("; ")}. Prices swing harder around events and the usual averages mean less, so treat these signals as less reliable than usual.`;
+});
+
+/* out of line (research 2.1) */
+const OL = R.outliers || [];
+if(OL.length){
+  $("outlierlede").textContent = `Prices unusually far from their own recent range: today’s price compared with the last 14 days, measured in typical daily swings. ${S.outlier_z} or more swings away, and at least ${Math.round(S.outlier_min_change*100)} % from the average, is rare. Often a single cheap or pricey listing, a buy-out, or news; check before acting. The 14-day average appears once there are ten days of scans.`;
+  $("outliers").innerHTML = `<thead><tr><th>Ware</th><th>Now</th><th>3-day avg</th><th>7-day avg</th><th>14-day avg</th><th>How unusual</th><th>Listed</th></tr></thead><tbody>`+
+    OL.map(r=>`<tr><td>${link(r.item_id)}${craftFloor(r)}</td><td>${money(r.last)}</td><td>${money(r.avg3)}</td><td>${money(r.avg7)}</td><td>${money(r.avg14)}</td><td><span class="sig ${r.z>0?"sell":"buy"}">${Math.abs(r.z).toFixed(1)} swings ${r.z>0?"above":"below"}</span></td><td>${(r.qty||0).toLocaleString("en-US")}</td></tr>`).join("")+`</tbody>`;
+} else $("outlierwrap").hidden = true;
+
+/* most traded (research 2.2) */
+const TR = R.mostTraded || [];
+if(TR.length){
+  $("traded").innerHTML = `<thead><tr><th>Ware</th><th>Price</th><th>Sells/day</th><th>Share of listings sold</th><th>Gold per day</th></tr></thead><tbody>`+
+    TR.map(r=>`<tr><td>${link(r.item_id)}</td><td>${money(r.last)}</td><td>${perday(r.sold_per_day)}</td><td>${r.sell_through==null?"–":Math.round(r.sell_through*100)+" %"}</td><td><b>${money(r.gold_per_day)}</b></td></tr>`).join("")+`</tbody>`;
+} else $("tradedwrap").hidden = true;
+
+/* markets and flips */
+$("markets").innerHTML = `<thead><tr><th>Ware</th><th>Lowest price</th><th>Listed</th><th>Value listed</th><th>vs 7-day avg</th></tr></thead><tbody>`+
+  R.markets.map(r=>`<tr><td>${link(r.item_id)}</td><td>${money(r.last)}</td><td>${(r.qty||0).toLocaleString("en-US")}</td><td>${money(r.last*Math.max(r.qty||0,1))}</td><td>${r.ratio!=null?`<span class="sig ${r.ratio>=1?"sell":"buy"}">${pct(r.ratio)}</span>`:"–"}</td></tr>`).join("")+`</tbody>`;
+const MV = R.movers || [];
+if(MV.length){
+  $("moverslede").textContent = `Price changes of at least 15 % between the scans of ${nice(R.prevDay)} and ${nice(R.scanDate)}, for wares with five or more listed. One scan apart, so a move can still be a single cheap or pricey listing.`;
+  $("movers").innerHTML = `<thead><tr><th>Ware</th><th>Before</th><th>Now</th><th>Change</th><th>Listed before</th><th>Listed now</th></tr></thead><tbody>`+
+    MV.map(r=>`<tr><td>${link(r.item_id)}</td><td>${money(r.prev)}</td><td>${money(r.last)}</td><td><span class="sig ${r.change>0?"sell":"buy"}">${r.change>0?"+":"−"}${Math.abs(Math.round(r.change*100))} %</span></td><td>${(r.prev_qty??"")}</td><td>${(r.qty||0).toLocaleString("en-US")}</td></tr>`).join("")+`</tbody>`;
+} else $("moverswrap").hidden = true;
+function flips(id, rows, label){
+  if(!rows.length){ $(id+"wrap").hidden = true; return 0; }
+  $(id).innerHTML = `<thead><tr><th>Ware</th><th>Auction price</th><th>${label}</th><th>Profit each</th><th>Listed</th></tr></thead><tbody>`+
+    rows.map(r=>`<tr><td>${link(r.item_id)}</td><td>${money(r.resale ?? r.last)}</td><td>${money(r.vendor)}</td><td><b>${money(r.profit)}</b></td><td>${(r.qty||0).toLocaleString("en-US")}</td></tr>`).join("")+`</tbody>`;
+  return rows.length;
+}
+const nFlips = flips("flipA", R.flipsVendor||[], "Vendor pays") + flips("flipB", R.flipsPost||[], "Vendor cost");
+if(!nFlips) $("flipwrap").hidden = true;
+
+/* crafted vendor flips: buy an ingredient, craft, sell the result to a vendor */
+function craftFloor(r){ return r.floor ? `<span class="cat">${"crafting floor"} ${money(r.floor)}</span>` : ""; }
+const CF = R.craftedFlips || [];
+if(CF.length){
+  $("craftlede").textContent = `Buy all the ingredients, craft, and sell what you make to a vendor. Auction house ingredients are bought cheapest first from the latest full scan; each further craft takes the next-cheapest units, and crafting stops when one runs out or the next craft would barely pay. Up to: the most to pay for one unit. Vendor supplies cost the merchant’s price. No auction cut, as nothing is sold on the auction house. Only recipes read from a profession window in game. Under Out of Line and Supply Lines, the crafting floor is what one unit may cost with the other ingredients at today’s price.`;
+  $("crafted").innerHTML = `<thead><tr><th>Craft</th><th>Ingredients per craft</th><th>Crafts</th><th>Cost / craft</th><th>Vendor pays</th><th>Profit / craft</th><th>Total</th><th>Return</th></tr></thead><tbody>`+
+    CF.map(r=>`<tr><td>${r.made>1?r.made+"× ":""}${link(r.item_id)}</td><td class="note ingr">${r.ingredients.map(x=>`<span>${x.amount}× ${link(x.item_id,false)} · ${x.vendor?`${money(x.avg_price)} ${"(vendor)"}`:(x.max_price>x.avg_price?`${"avg."} ${money(x.avg_price)}, ${"up to"} ${money(x.max_price)}`:money(x.avg_price))}</span>`).join("<br>")}${r.manual?`<br>${"number made not checked in game"}`:""}</td><td>${r.crafts.toLocaleString("en-US")}</td><td>${money(r.cost)}</td><td>${money(r.value)}</td><td>${money(r.profit_per_craft)}</td><td><b>${money(r.total)}</b></td><td>${r.roi==null?"–":Math.round(r.roi*100)+" %"}</td></tr>`).join("")+`</tbody>`;
+} else $("craftVwrap").hidden = true;
+const CA = R.craftedAh || [];
+if(CA.length){
+  $("craftahlede").textContent = `Buy every ingredient (on the auction house at today’s price, supplies from a vendor), craft, and post the result. Only items that sell: measured in our scans or in the community table. Resale is the lowest of today’s price, the 7-day average and the community median; the profit is after the ${Math.round(R.cut*100)} % auction cut and the deposits of listings that need posting again. Crafts a day are a quarter of the item’s daily sales, as others sell it too.`;
+  $("craftedah").innerHTML = `<thead><tr><th>Craft</th><th>Ingredients</th><th>Cost</th><th>Resale</th><th>Profit / craft</th><th>Crafts a day</th><th>Total</th><th>Return</th></tr></thead><tbody>`+
+    CA.map(r=>`<tr><td>${r.made>1?r.made+"× ":""}${link(r.item_id)}</td><td class="note">${r.reagents.map(([i,n])=>`${n}× ${link(i,false)}`).join("<br>")}${r.manual?`<br>${"number made not checked in game"}`:""}</td><td>${money(r.cost)}</td><td>${money(r.resale)}</td><td><b>${money(r.profit_per_craft)}</b></td><td>${r.crafts}</td><td><b>${money(r.total)}</b></td><td>${r.roi==null?"–":Math.round(r.roi*100)+" %"}</td></tr>`).join("")+`</tbody>`;
+} else $("craftAwrap").hidden = true;
+if(!CF.length && !CA.length) $("craftwrap").hidden = true;
+
+/* farming: measured zones (from AHledger's loot records) */
+const FZ = R.farmZones || [], FM = R.farmMin || {min_hours:2, min_opens:30};
+const ready = FZ.filter(z=>z.enough), early = FZ.filter(z=>!z.enough);
+if(FZ.length){
+  $("zonelede").textContent = `Everything you looted per hour in each zone over the last 30 days, recorded by AHledger: every drop, node, chest and catch, valued at the better of today’s auction price (after the ${Math.round(R.cut*100)} % cut) and the vendor price. Time counts by where you looted within each hour, so travel and town time lower the rate a little. A zone counts once it has ${FM.min_hours} hours and ${FM.min_opens} corpses or nodes.` + (early.length ? ` Still collecting: ${early.map(z=>`${esc(z.zone)} (${z.hours} h)`).join(", ")}.` : "");
+  if(ready.length){
+    $("zones").innerHTML = `<thead><tr><th>Zone</th><th>Hours</th><th>Looted / hour</th><th>Best wares (per hour)</th><th>Gold / hour</th></tr></thead><tbody>`+
+      ready.map(z=>`<tr><td><b>${esc(z.zone)}</b>${z.sources.length?`<span class="cat">${esc(z.sources.join(", "))}</span>`:""}</td><td>${z.hours}</td><td>${z.opens_per_hour}</td><td class="note">${z.top.map(x=>`${link(x.item_id,false)} ${x.per_hour}${x.sold_to==="vendor"?" (vendor)":""}`).join("<br>")}</td><td><b>${money(z.gph)}</b></td></tr>`).join("")+`</tbody>`;
+  } else $("zones").outerHTML = `<p class="callout quiet empty">No zone has enough loot recorded yet.</p>`;
+} else $("zonewrap").hidden = true;
+
+if(R.farms.length){
+  const nMeasured = R.farms.filter(f=>f.basis==="measured").length;
+  $("farmlede").textContent = `Routes from farms.json at today’s prices, after the ${Math.round(R.cut*100)} % auction cut. ` +
+    (nMeasured ? `Where your own loot covers a route, its rate is measured (marked); the others are estimates from farms.json.` : `All rates are estimates from farms.json until your own loot covers them.`);
+  $("farm").innerHTML = `<thead><tr><th>Ware</th><th>Where</th><th>Per hour</th><th>Basis</th><th>Price</th><th>Gold / hour</th></tr></thead><tbody>`+
+    R.farms.map(f=>{
+      const where = f.zone ? `<a href="${R.wowheadBase}/zone=${f.zone}" target="_blank" rel="noopener">${esc(f.zoneName)}</a>` : esc(f.zoneName);
+      const fn = (ed.farm_notes||{})[f.item_id];
+      return `<tr><td>${link(f.item_id)}</td><td class="note">${esc(f.what)}, ${where}${fn?`<br>${esc(fn)}`:""}</td><td>${f.basis==="measured"?"":"~"}${f.perHour}</td><td>${f.basis==="measured"?`Measured (${f.measuredHours} h)`:"Estimate"}</td><td>${money(f.last)}</td><td><b>${money(f.gph)}</b></td></tr>`;
+    }).join("")+`</tbody>`;
+} else { $("farmhead").hidden = true; $("farmlede").hidden = true;
+  $("farm").outerHTML = FZ.length ? "" : `<p class="callout quiet empty">No farm routes with prices yet. Play with AHledger on, or add routes to farms.json.</p>`; }
+const ideas = ed.farm_ideas||[];
+if(ideas.length) $("ideas").innerHTML = ideas.map(x=>`<li>${link(x.item_id,false)} · ${money(R.prices[x.item_id])} · <em>${esc(x.where)}</em>. ${esc(x.why)}</li>`).join("");
+else $("ideaswrap").hidden = true;
+const watch = ed.watch||[];
+if(watch.length) $("watch").innerHTML = watch.map(x=>`<li>${link(x.item_id,false)} · ${money(R.prices[x.item_id])}. ${esc(x.why)}</li>`).join("");
+else $("watchwrap").hidden = true;
+
+/* charts */
+const N = R.dates.length;
+$("chartlede").textContent = `${N} days of minimum buyout for the most traded wares. Touch or hover a chart to read a day.`;
+const coin = (c,dp=1) => c>=10000 ? `${(c/10000).toFixed(c>=1e6?0:dp)}g` : c>=100 ? `${(c/100).toFixed(dp>1?1:0)}s` : `${Math.round(c)}c`;
+const W=320,H=150,L=40,Rr=10,T=10,B=24;
+R.charts.forEach((it,idx)=>{
+  const s=it.series;
+  const avg=s.map((_,d)=>{ const w=s.slice(Math.max(0,d-6),d+1).filter(v=>v!=null); return d<6||w.length<3?null:w.reduce((a,b)=>a+b,0)/w.length; });
+  const all=s.concat(avg).filter(v=>v!=null);
+  if(!all.length) return;
+  let lo=Math.min(...all), hi=Math.max(...all); const pad=(hi-lo)*.12||hi*.05||1; lo=Math.max(0,lo-pad); hi+=pad;
+  const x=d=>L+d*(W-L-Rr)/(N-1), y=v=>T+(hi-v)*(H-T-B)/(hi-lo);
+  const path=arr=>{ let p="", pen=false; arr.forEach((v,d)=>{ if(v==null){pen=false;return;} p+=`${pen?"L":"M"}${x(d).toFixed(1)} ${y(v).toFixed(1)}`; pen=true; }); return p; };
+  const pts=s.map((v,d)=>v==null?null:[d,v]).filter(Boolean);
+  const area=pts.length>1?`M${x(pts[0][0])} ${H-B}`+pts.map(([d,v])=>`L${x(d).toFixed(1)} ${y(v).toFixed(1)}`).join("")+`L${x(pts.at(-1)[0])} ${H-B}Z`:"";
+  const ticks=[lo+(hi-lo)*.1,(lo+hi)/2,hi-(hi-lo)*.1];
+  const lastI=pts.at(-1)[0], lastV=pts.at(-1)[1];
+  const up=it.ratio>=1;
+  const fig=document.createElement("figure");
+  const xl=[0,Math.floor((N-1)/2),N-1];
+  fig.innerHTML=`<figcaption><span>${link(it.item_id,false)}</span><span class="chg ${up?"up":"down"}">${pct(it.ratio)} vs avg</span></figcaption>
+  <svg class="chart" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(item(it.item_id).name)} price over ${N} days, now ${coin(it.last)}">
+    <defs><linearGradient id="wash${idx}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8a5a2b" stop-opacity=".32"/><stop offset="1" stop-color="#8a5a2b" stop-opacity="0"/></linearGradient></defs>
+    ${ticks.map(t=>`<line x1="${L}" x2="${W-Rr}" y1="${y(t)}" y2="${y(t)}" stroke="#8a5a2b" stroke-opacity=".35" stroke-dasharray="1 3"/><text x="${L-6}" y="${y(t)+3}" text-anchor="end">${coin(Math.round(t), (hi-lo)/hi<.25?2:1)}</text>`).join("")}
+    <line x1="${L}" x2="${W-Rr}" y1="${H-B}" y2="${H-B}" stroke="#8a5a2b"/>
+    ${xl.map((d,k)=>`<text x="${x(d)}" y="${H-7}" text-anchor="${k===0?"start":k===2?"end":"middle"}">${short(R.dates[d])}</text>`).join("")}
+    <path d="${area}" fill="url(#wash${idx})"/>
+    <path d="${path(avg)}" fill="none" stroke="#8b1a1a" stroke-width="1.4" stroke-dasharray="4 3"/>
+    <path d="${path(s)}" fill="none" stroke="#3a3532" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+    <circle cx="${x(lastI)}" cy="${y(lastV)}" r="4" fill="${up?"#8b1a1a":"#4a5a22"}" stroke="#e2cfa6" stroke-width="1.5"/>
+    <line class="hair" x1="0" x2="0" y1="${T}" y2="${H-B}" stroke="#3a3532" stroke-opacity=".5" visibility="hidden"/>
+    <circle class="hdot" r="3.5" fill="#3a3532" visibility="hidden"/>
+    <rect x="${L}" y="${T}" width="${W-L-Rr}" height="${H-T-B}" fill="transparent"/>
+  </svg><div class="tip" hidden></div>`;
+  $("charts").appendChild(fig);
+  const svg=fig.querySelector("svg"), tip=fig.querySelector(".tip"), hair=svg.querySelector(".hair"), dot=svg.querySelector(".hdot");
+  svg.addEventListener("pointermove",move); svg.addEventListener("pointerdown",move);
+  svg.addEventListener("pointerleave",()=>{tip.hidden=true; hair.setAttribute("visibility","hidden"); dot.setAttribute("visibility","hidden");});
+  function move(e){
+    const b=svg.getBoundingClientRect(); const px=(e.clientX-b.left)*W/b.width;
+    const d=Math.max(0,Math.min(N-1,Math.round((px-L)/((W-L-Rr)/(N-1)))));
+    hair.setAttribute("x1",x(d)); hair.setAttribute("x2",x(d)); hair.setAttribute("visibility","visible");
+    if(s[d]!=null){ dot.setAttribute("cx",x(d)); dot.setAttribute("cy",y(s[d])); dot.setAttribute("visibility","visible"); } else dot.setAttribute("visibility","hidden");
+    tip.hidden=false; tip.innerHTML=`${short(R.dates[d])} · ${s[d]!=null?money(s[d]):"no scan"}`;
+    tip.style.left=(x(d)*b.width/W)+"px"; tip.style.top=(svg.offsetTop+y(s[d]??lo)*b.height/H)+"px";
+  }
+});
+if(!R.charts.length) $("charts").outerHTML = `<p class="callout quiet empty">Charts appear once an item has at least five days of history.</p>`;
+
+/* method */
+$("rules").innerHTML = `<dt>Buy</dt><dd>Price ≤ ${Math.round(S.buy_below_ratio*100)} % of the 7-day ${S.robust===false?'mean':'median'}, at least ${S.min_listed} listed, resale ≥ ${S.margin_of_safety}× price; ranked by expected profit.</dd>
+  <dt>Sell</dt><dd>Price ≥ ${Math.round(S.sell_above_ratio*100)} % of the 7-day ${S.robust===false?'mean':'median'}.</dd>
+  <dt>Farm</dt><dd>Drops per hour × price × ${(1-R.cut).toFixed(2)} (after the auction cut).</dd>
+  <dt>Stock</dt><dd>Short: under ${Math.round(S.shortage_ratio*100)} % of the usual quantity; glut: over ${S.glut_ratio}× usual.</dd>
+  <dt>CPI</dt><dd>Orgrimmar CPI: the most traded profession goods and consumables, priced against the first full week after launch (= 100); basket and weights renewed every four weeks and chained.</dd>
+  <dt>Thin market</dt><dd>Few units listed, patchy history or few sales: no buy ideas, other signals with caution.</dd>
+  <dt>List at</dt><dd>The price with the best expected return per listing, from how often listings at each price level sell.</dd>
+  <dt>Unusual</dt><dd>Price ${S.outlier_z} or more typical daily swings away from its last 14 days and at least ${Math.round(S.outlier_min_change*100)} % from the average (needs 7 days of scans).</dd>
+  <dt>Events</dt><dd>Within ${S.event_window_days} days of a major event, signals carry a warning.</dd>
+  <dt>Floor</dt><dd>Items under ${money(S.min_price_copper)} are ignored.</dd>`;
+$("sources").innerHTML = `Prices from the ${esc(R.source)} of ${nice(R.scanDate)}, kept in the local price history. Item pages link to <a href="${R.wowheadBase}" target="_blank" rel="noopener">Wowhead</a>. Drop rates in farms.json are your own estimates.`;
+$("footer").textContent = (R.demo ? "Demo figures generated for testing. " : "") + `Drawn up ${R.generated.replace("T"," at ")}. Financial Times Orgrimmar gives ideas, not guarantees: the market can turn by the next scan.`;
+/* public version (shared on Discord): no personal wording */
+if(R.public){
+  $("farmhead").textContent = "Farm routes";
+  if(R.farms.length) $("farmlede").textContent = `Farm routes at today’s prices, after the ${Math.round(R.cut*100)} % auction cut. Rates per hour are estimates.`;
+  $("sources").innerHTML = $("sources").innerHTML.replace("Drop rates in farms.json are your own estimates.", "Drop rates are estimates.");
+}
+</script>
+</body>
+</html>
